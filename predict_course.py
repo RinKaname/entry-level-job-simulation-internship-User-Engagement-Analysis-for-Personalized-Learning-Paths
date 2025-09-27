@@ -8,9 +8,9 @@ import warnings
 # Ignore potential warnings from scikit-learn about unknown categories if the sample data has them
 warnings.filterwarnings('ignore', category=UserWarning, module='sklearn')
 
-def predict_course_for_user(user_profile):
+def predict_course_category_for_user(user_profile):
     """
-    Loads data, trains a model, and predicts the best starting course for a given user profile.
+    Loads data, trains a model, and predicts the best starting course CATEGORY for a given user profile.
     This entire process is done in memory.
 
     Args:
@@ -23,11 +23,12 @@ def predict_course_for_user(user_profile):
         # EntryLevelStudentsData.csv contains course details.
         course_details_df = pd.read_csv("EntryLevelStudentsData.csv")
         merged_df = pd.merge(enrollment_df, course_details_df, on='course_id', suffixes=('_student', '_course'))
-        merged_df.dropna(subset=['age', 'gender', 'location', 'course_name_student'], inplace=True)
+        merged_df.dropna(subset=['age', 'gender', 'location', 'category'], inplace=True)
 
         # Define features (X) and target (y) for the full dataset
         features = ['age', 'gender', 'location']
-        target = 'course_name_student'
+        # **MODIFIED**: The target is now 'category'
+        target = 'category'
         X = merged_df[features]
         y = merged_df[target]
 
@@ -51,7 +52,7 @@ def predict_course_for_user(user_profile):
         # NOTE: In a production environment, the model would be trained once and saved.
         # Here, we retrain it each time as a workaround for environment limitations
         # that prevent saving large model files.
-        print("Training model on the full dataset for prediction...")
+        print("Training model on the full dataset for category prediction...")
         model_pipeline.fit(X, y)
         print("Training complete.")
 
@@ -59,9 +60,11 @@ def predict_course_for_user(user_profile):
         print(f"\nGenerating recommendation for user profile:\n{user_profile.to_string(index=False)}\n")
         prediction = model_pipeline.predict(user_profile)
 
-        print("--- Recommended Course ---")
-        print(f"Recommended Course: {prediction[0]}")
-        print("--------------------------")
+        print("--- Recommended Course Category ---")
+        print(f"Recommended Category: {prediction[0]}")
+        print("---------------------------------")
+        print("\nSuggestion: You can now recommend popular or highly-rated courses from this category.")
+
 
     except FileNotFoundError as e:
         print(f"Error: {e}. Please ensure the CSV files are in the correct directory.")
@@ -76,4 +79,4 @@ if __name__ == '__main__':
         'location': 'Lake Michelle'  # Using a location from the dataset
     }])
 
-    predict_course_for_user(sample_user)
+    predict_course_category_for_user(sample_user)

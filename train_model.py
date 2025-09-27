@@ -10,7 +10,7 @@ import joblib
 def train_recommendation_model():
     """
     This function loads the student and course data, preprocesses it,
-    and trains a classification model to recommend a course based on user demographics.
+    and trains a classification model to recommend a course CATEGORY based on user demographics.
     The trained model is then evaluated.
     """
     try:
@@ -23,15 +23,16 @@ def train_recommendation_model():
 
         # --- Data Preparation ---
         # Drop rows with missing values in our feature/target columns for simplicity.
-        merged_df.dropna(subset=['age', 'gender', 'location', 'course_name_student'], inplace=True)
+        merged_df.dropna(subset=['age', 'gender', 'location', 'category'], inplace=True)
 
         # Define features (X) and target (y)
         features = ['age', 'gender', 'location']
-        target = 'course_name_student'
+        # **MODIFIED**: The target is now 'category' for a more robust prediction
+        target = 'category'
         X = merged_df[features]
         y = merged_df[target]
 
-        # Split the data into training and testing sets
+        # Split the data into training and testing sets, stratifying by the new target
         X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)
 
         # --- Preprocessing and Model Pipeline ---
@@ -51,7 +52,7 @@ def train_recommendation_model():
         ])
 
         # --- Model Training ---
-        print("Training the course recommendation model...")
+        print("Training the course category recommendation model...")
         model_pipeline.fit(X_train, y_train)
         print("Model training complete.")
 
