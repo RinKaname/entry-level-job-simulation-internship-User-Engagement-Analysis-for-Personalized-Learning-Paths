@@ -1,0 +1,501 @@
+student_id,name,age,gender,location,enrollment_date,course_id,course_name,progress_percentage,completion_date,portfolio_score
+35723d85-d596-47b1-8e89-95798e159c14,Jessica Mcguire,55,Non-binary,Walkerland,2021-07-09,c7da02b4-a356-48d3-bb30-1f37bb542a8f,Maximize Innovative Platforms,6.68,2022-07-06,5.6
+2558a779-1999-4501-9c52-56d057d9ba0f,Michael Shah,35,Female,West Davidtown,2022-11-06,659e3086-ea5c-48c7-8672-76101344972d,Orchestrate Robust Systems,23.59,2020-02-09,4.1
+7c88e19c-00c4-48fc-8b52-f4d7a9786258,Brooke Blair,39,Prefer not to say,Lopezville,2023-07-02,0cb476b7-2fba-4aa0-9e24-6601672afe2c,Drive Bricks-And-Clicks E-Business,75.21,,4.3
+32e5d36f-beb5-4c23-9c0b-a280828263fa,Jeffrey Miller II,36,Non-binary,East Sharonton,2020-05-07,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,98.24,,7.9
+6e78b267-20d9-4a8e-9b78-0e80df133dcf,Cindy Thompson,18,Non-binary,Ericashire,2020-01-07,5a97a917-18f3-42a2-8dfa-5e56e1f59973,Innovate Robust Roi,85.93,2022-05-05,9.9
+5b3f9f03-c5c2-4277-af38-f825ad1d3671,Lisa Mcguire,18,Prefer not to say,Port Brandi,2020-04-24,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,34.11,2021-06-06,4.2
+b782f3ea-28ee-45f0-8c02-021e29cb18ca,Erin Gregory,47,Male,Anthonyview,2021-05-16,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,57.81,2022-10-31,8.0
+8be63eb0-5b67-4054-8afb-7a69a8f0a058,Jeffrey Atkinson,38,Female,Waltersbury,2022-07-23,8a488d5f-ab40-45d6-9667-7e68cfdf5943,Visualize Integrated Portals,24.27,,6.8
+5cd9b353-628c-49bc-b819-be74cfbff18c,Jeffrey Reilly,44,Male,Holtport,2023-06-23,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,97.98,,9.3
+7cb37730-08e2-4bb3-beab-93a67c774510,Edwin Perry,29,Male,South Robert,2021-03-21,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,70.26,2023-01-11,3.8
+3a3bf992-8030-481a-b1a8-f9c9d8c69639,Shelby Ortega,37,Prefer not to say,Kellyshire,2023-04-24,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,66.2,2024-01-09,1.6
+712d01d9-c966-40d0-8c02-e978b8fd71b3,Victoria Harris,30,Non-binary,West Emilyborough,2023-02-09,6c74e326-a37e-4715-8837-7bd1257ff33a,Morph User-Centric Schemas,81.17,2023-09-25,1.3
+ad3ec999-3822-4dd1-9312-f59b86597af0,Sandra Walsh,39,Female,Cristianmouth,2020-07-20,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,19.49,2023-09-27,3.6
+32a0a2aa-70e5-4a53-9d81-8c179cf06db1,Andrea Pope,35,Prefer not to say,Jeffreyburgh,2022-01-12,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,21.36,2022-09-07,8.0
+92df8956-891d-4283-b7a8-7d3545d71b97,Elizabeth Hamilton,54,Non-binary,South Andreaside,2023-03-20,d27df333-38e7-4dfa-b2aa-04ee72d433f5,Synergize Seamless Paradigms,80.48,,2.4
+21a5e506-271d-485f-a464-6e6c2ffdb2ae,James Fields,32,Non-binary,Krististad,2020-07-20,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,45.15,,4.9
+4b387e5c-b0e0-4616-b10c-2581810a7ad8,Jennifer Stephens,60,Female,Craigburgh,2023-03-15,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,32.4,2020-06-10,5.1
+2d5fbdf9-8bde-42bd-baac-3b62c5a6b927,Charles Harper,53,Male,East Suzannemouth,2023-03-16,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,5.54,2021-01-29,6.6
+a3e89fdd-294d-4acb-abd6-5c7cb2b0ed1c,Veronica Miller,42,Female,Cruzview,2020-10-18,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,5.85,,3.2
+6ecee2d2-a4f4-4a9c-a08d-c97e60b5c9a2,Elizabeth Anderson,36,Male,Robertsonton,2024-03-09,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,31.18,2022-03-17,9.1
+2f00f299-89b4-4671-8784-3f76e4088f98,James West,35,Prefer not to say,West Michael,2022-04-08,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,49.61,2020-08-23,9.0
+515ff055-ff82-4d4f-813e-1dede12ac8af,Tara Jackson,35,Prefer not to say,Jimenezville,2020-10-01,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,4.55,2024-05-30,3.5
+cf9e83c1-11e0-4925-a0ce-09bf73cbffac,Alan Nelson,60,Male,Crawfordfurt,2023-08-26,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,76.05,2024-01-11,8.3
+c8d14783-29ec-4573-bb64-f0d437565c44,Ronald Gibson,51,Non-binary,Port Ryan,2020-04-15,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,72.12,,4.6
+005795f5-4586-465d-ad2a-ec20c8cd3d57,Carrie Garcia,32,Non-binary,Stewartside,2021-09-29,c7da02b4-a356-48d3-bb30-1f37bb542a8f,Maximize Innovative Platforms,35.3,2024-02-16,3.8
+306df2cf-63dc-4ece-b0b3-c588ddcf8880,Wyatt Dominguez,51,Female,South Michellefurt,2021-02-01,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,94.74,2020-09-05,9.8
+7aa75e5d-e6ed-46c6-98d8-201fe405135b,Michael Dyer,29,Male,Meltonburgh,2023-01-17,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,65.73,2020-12-07,3.8
+e57fb143-fb6e-4fb0-9d25-b6fb3007481e,William Salazar,35,Non-binary,Lake Charles,2022-06-12,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,94.14,2022-05-25,9.3
+24f3d89a-488b-4de9-9d0d-fadc66a3218b,Kristin Yang,23,Non-binary,South Julie,2023-04-21,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,89.69,2024-01-25,9.1
+31bcaf08-17a0-4d5e-a481-edbba84110a1,Heather Brown,59,Male,Grahammouth,2023-08-06,5917be82-998a-4d76-bac6-51960486fa0b,Benchmark Clicks-And-Mortar Supply-Chains,62.0,2023-12-11,9.9
+edacefbb-8200-4933-b775-a8deb6330f92,Katherine Jensen,37,Male,Lake Jamesstad,2020-05-11,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,86.61,,4.8
+11aefb04-65b5-4bee-8136-8f5b1aad870a,Ryan Reese,28,Non-binary,Lake Andrewbury,2022-05-31,f13b00c1-9193-4ffe-bab1-0d45de34323c,Incubate User-Centric Eyeballs,57.27,2023-02-25,3.0
+1f7101c9-8a80-481d-9746-c6902dd12fe9,Justin Gray,34,Male,South Vincent,2021-10-06,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,19.99,2023-07-26,8.3
+fe7fd5d7-2c83-40f1-8abd-2db3514aecde,Anna Cooper,29,Prefer not to say,Blairton,2022-03-04,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,50.34,2024-02-16,7.4
+a6b7c1fb-796c-43ab-bbda-a8418808f2ae,Jeremiah Kaufman,18,Male,West Mariefort,2022-10-20,80587f52-8abe-483e-8ccf-5623e09a3a86,Morph Back-End Schemas,72.28,2023-05-14,2.6
+a6054c67-1177-4129-93bc-22b73144ee37,Joseph Davis,23,Non-binary,West Michael,2022-05-30,5917be82-998a-4d76-bac6-51960486fa0b,Benchmark Clicks-And-Mortar Supply-Chains,65.39,2022-03-11,1.1
+731f4556-8272-4133-a9b7-cd9175d39f99,Luis Evans,46,Prefer not to say,West Christopher,2021-02-18,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,15.22,2022-02-06,9.9
+cc1b7866-97ba-4ea6-b461-dcf3884aee0d,Dawn Zuniga,59,Female,South Nicole,2020-04-10,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,0.06,2021-04-07,5.8
+32618c5a-e5e3-45f3-a5cf-ca77cef11585,Debra Choi,42,Non-binary,Barberchester,2020-02-17,c7da02b4-a356-48d3-bb30-1f37bb542a8f,Maximize Innovative Platforms,80.91,2020-09-20,6.9
+5ef47684-5116-48bd-99ae-35ebb6f91e64,Jason Rice,56,Prefer not to say,Malloryton,2022-08-29,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,40.47,2020-09-30,8.1
+28f546e1-ab4a-4500-8043-2fb2ae7b74ad,Scott Jones,52,Male,Coreyberg,2023-10-04,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,45.27,2024-02-26,2.7
+401cbced-f108-4e9b-95f1-eae74690d87b,Crystal Strickland,20,Male,Dennisport,2024-01-11,7987d489-37fc-415b-a959-f682779f3407,Harness Impactful Bandwidth,36.61,2022-12-14,9.2
+905d144a-57a9-4f26-97b6-a0b78de79130,Jennifer Gutierrez,50,Female,Lake Donaldside,2021-10-23,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,96.95,,7.9
+0b9ba06d-15f7-4646-84d1-7284640b9f49,Tracy Phillips,42,Non-binary,Riverashire,2021-10-22,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,62.06,,4.1
+286c568a-c810-4d20-83e2-f67cf09d6c37,Melinda Aguilar,50,Female,Krystaltown,2021-08-07,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,94.35,,3.5
+dd00c260-d4a8-4605-a71d-10e1e479684f,Shawn Henry,29,Male,North Darin,2022-08-21,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,57.88,,1.7
+c990fc31-2809-4439-8bdf-e86ed62dd97b,Karen Sanchez,28,Non-binary,New Brianberg,2021-02-04,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,6.14,2022-10-28,5.7
+ae8cbd43-9323-4b96-808b-f92e3e57d0fa,Kevin Harmon,53,Prefer not to say,East Scottville,2022-02-09,f54773c7-b1d6-419e-a2b1-5cd16bbb2ad7,Engineer Mission-Critical Experiences,6.29,2020-02-06,1.5
+e772bc58-3d1e-4514-a75d-f3824b259c88,Sherry Moore,26,Prefer not to say,New Jody,2020-10-31,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,51.46,2023-01-27,3.5
+57c0d28e-b81f-4fea-b8e1-f9722c6e2f25,Pamela Adams,27,Female,West James,2023-10-17,cd23da36-cf50-41fc-b28e-29158e98b309,Reinvent Revolutionary Partnerships,20.15,2020-12-07,7.7
+d49380ec-e113-475a-a203-329aea559998,Maria Wise,27,Female,Sherimouth,2021-11-22,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,58.53,2022-04-16,9.3
+59a1655a-cdc8-435e-9c04-2c3e65091ab1,Kristen Scott,36,Prefer not to say,Michaelland,2022-09-05,80587f52-8abe-483e-8ccf-5623e09a3a86,Morph Back-End Schemas,72.47,,4.1
+7751d405-0107-4be9-aead-a625b9025d66,Eric Arias,26,Male,New Adambury,2024-03-02,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,22.33,,5.5
+5ca83a87-fd10-459e-b7fa-4781f59007cb,Tonya Cook,59,Female,South Jacqueline,2022-03-13,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,90.85,2023-04-09,1.1
+01eb0a26-7b81-49ea-beac-28d9305ae45f,Carol Miller,50,Non-binary,Port Lauramouth,2022-09-01,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,83.65,2020-05-12,4.9
+7612ceef-7a2b-433a-b6e9-5dd6bf7e44f2,Joshua Price,56,Male,South Angelaside,2022-03-09,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,32.66,2023-11-14,2.7
+01718a74-7d40-4b64-ae0a-a8bb9b80a559,Christopher Briggs,42,Non-binary,West Jeffrey,2020-11-21,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,59.89,2022-11-21,9.3
+0005dfcd-be26-4728-b7bd-3a8209c6faac,Jeremiah Mitchell,55,Female,Lake Toddmouth,2022-04-01,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,62.08,,6.0
+1d2be6e4-9fc5-4aaf-8922-2ed68cdb4d10,Margaret Thornton,45,Male,Antoniostad,2021-07-17,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,21.31,2022-11-14,6.5
+86a75b5d-1ed0-4708-a336-fbf10d4864e8,Christopher Walker,46,Prefer not to say,Kevinfort,2020-02-03,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,11.78,2021-04-09,3.7
+c6b4494e-94e8-48fc-9771-d9719c0c072f,George Ross MD,33,Prefer not to say,North Frank,2022-04-17,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,81.62,2023-11-27,1.7
+c247a741-3bb6-436e-b6b3-0c303b0dfec2,Lindsey Collins,21,Prefer not to say,Port Sara,2021-05-20,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,72.66,2023-06-24,7.1
+c4a8b900-934b-43cc-ae01-df8c8ffae15b,Sheila Lynch,44,Non-binary,Lisastad,2022-10-08,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,3.16,,6.1
+078ae29a-dfe6-4a09-8614-4a2b7f5b6ccb,Amanda Hardin,53,Male,Annaton,2021-02-20,cd23da36-cf50-41fc-b28e-29158e98b309,Reinvent Revolutionary Partnerships,97.37,2023-02-09,2.3
+74253979-6717-4a04-bbbd-4bdf99327bf1,Laura Kaiser,55,Prefer not to say,East Richardside,2020-02-04,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,92.73,2021-06-24,1.7
+63104889-cc9e-4c3c-8514-c7cdb9fea7e0,Mark Roberts,44,Male,Port Josemouth,2020-05-16,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,82.69,2022-03-18,6.5
+c358ed41-4233-4cac-99b8-371fcf0d84ca,Eileen Ramos,21,Prefer not to say,Aprilhaven,2020-07-08,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,39.65,,2.6
+483506d7-b99c-4005-8b7b-d6ad709471ce,Dillon Walter,57,Female,Meganside,2021-03-16,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,37.74,,4.0
+b3bb9d24-f85a-4283-9534-967db9f1e7e1,Marcus Williams,55,Male,Ballardmouth,2020-05-09,61138c92-c2f8-4535-86eb-ebe358dd38f8,Transform Out-Of-The-Box Schemas,89.61,2021-05-13,9.1
+50766e10-03b5-4944-9e34-1c391e04dfc4,Robin Baker,48,Prefer not to say,North Jacob,2022-09-10,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,74.11,2023-08-05,5.8
+891668de-5074-4a2f-a37c-1d7eb5914609,Jeffrey Gill,33,Non-binary,Richardstad,2023-10-17,61138c92-c2f8-4535-86eb-ebe358dd38f8,Transform Out-Of-The-Box Schemas,97.53,2023-03-29,1.1
+18911005-7139-4694-afa6-02200d9d07fc,Tamara Watson,59,Non-binary,Hannahchester,2022-09-10,cd23da36-cf50-41fc-b28e-29158e98b309,Reinvent Revolutionary Partnerships,12.85,2021-02-03,7.0
+9588adef-5f2a-430c-97cd-ff6ecb180214,Oscar Cole,47,Male,Lake Gail,2022-12-25,f13b00c1-9193-4ffe-bab1-0d45de34323c,Incubate User-Centric Eyeballs,80.12,2023-09-23,7.1
+cb3ca81a-e28a-4bad-8799-37a105d07c7b,Melissa Stewart,49,Non-binary,Port Sarahhaven,2022-04-06,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,23.12,,7.2
+a88e0601-e09e-4d59-9a2c-2d862beadba5,Allison Porter,45,Female,New Wendy,2021-04-16,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,59.91,2020-03-26,2.0
+c968c9d3-7341-4d31-927e-9c9782007739,Suzanne Fernandez,19,Female,Melaniestad,2022-07-14,7987d489-37fc-415b-a959-f682779f3407,Harness Impactful Bandwidth,29.92,2021-07-19,1.1
+1be1ce89-fda6-42f2-9c09-de4cec89d879,Sean Brown,55,Male,Gonzalezton,2021-01-09,0233a0a9-3428-4dfc-b308-206a6a129e4a,Scale 24/7 Mindshare,42.96,2020-08-02,5.3
+fb8f9384-2107-471c-93bf-8431433e3d73,Joann Johnson,42,Male,South Josephport,2021-08-23,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,2.36,2022-10-14,3.8
+584e0647-f859-4ecf-9d7b-636e145de924,Monica Bell PhD,18,Female,Robbinsburgh,2021-02-09,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,50.07,2020-01-26,8.7
+9015b925-d283-47dc-b8be-865916894559,Richard Walton,52,Prefer not to say,Fernandezfurt,2020-03-14,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,84.83,2021-06-18,9.9
+db05c1ac-3bb9-4b78-890e-2644e4738f07,Robert Jackson,58,Non-binary,Marvinstad,2022-04-03,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,2.43,2021-12-01,1.4
+97de0887-5b04-42dd-8dcd-ba1ed54c64ac,Albert Whitaker,21,Prefer not to say,Sotoport,2023-09-15,00096c59-ad88-47d7-9e85-b5d365ebe7f0,Drive Dynamic Eyeballs,56.31,2022-06-05,2.8
+7b6ef62d-5cbf-488b-acf7-ced9a34ca1af,Rachel Beck,29,Male,Sharonberg,2021-06-13,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,65.47,2022-03-02,5.6
+ecbd0be3-53d4-4e64-b97f-71f2699531e1,Kevin Pineda,58,Prefer not to say,Georgetown,2023-11-17,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,34.81,2020-09-13,6.7
+f6321a94-b39e-4ba9-a16a-197f3af6cfe7,Thomas Gregory,50,Non-binary,Matthewton,2022-06-02,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,25.69,,2.7
+eec26ddc-80da-494f-8ae1-1a616d45aca4,Eric Welch,27,Non-binary,Lake Gabrielchester,2022-07-04,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,53.15,2023-09-30,8.9
+a1894b42-5bdc-4fae-9520-c2ce4e430e18,Emily Lester,40,Male,Audreymouth,2021-09-02,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,98.14,2022-07-07,4.3
+92a271dc-5a9a-4cf1-995f-6a492c49818c,Pamela Washington,20,Female,Johnsonbury,2020-08-25,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,53.5,,3.7
+fe74683c-e343-431c-aff8-0c4de57b5b42,Whitney Stone,25,Prefer not to say,South Pamelabury,2022-02-19,8a488d5f-ab40-45d6-9667-7e68cfdf5943,Visualize Integrated Portals,36.88,2023-03-27,9.1
+beb5debd-4940-4625-8397-31b3c8f8d75b,Melissa Barrett,31,Non-binary,Andrewside,2023-02-21,29e9163c-5043-4af2-a803-1927f7499bfd,Empower Sticky Mindshare,29.65,,3.2
+f84fa78c-3a03-4be1-9803-5b257acd710c,Jamie Jordan,33,Non-binary,North Victoria,2023-12-23,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,80.81,2024-03-19,2.0
+dd28067d-6dd5-4908-8961-229e05c23efa,Karen Martin,51,Female,Longborough,2021-07-14,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,84.29,2021-05-07,9.8
+06c7a7bf-0215-4b0e-9ea2-4eda4517c064,Joel Whitney,18,Female,Crawfordmouth,2024-01-31,d27df333-38e7-4dfa-b2aa-04ee72d433f5,Synergize Seamless Paradigms,89.01,,2.8
+884df8f5-c4af-4aab-b13d-648afe3db812,Terrence Ferguson,59,Non-binary,Westhaven,2021-04-12,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,51.11,2023-12-26,1.5
+16879b91-7be8-4e9b-8d10-234bea87561f,Frank Brady,28,Female,Port James,2024-03-02,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,97.98,2024-03-15,9.4
+a2654f60-5e2a-47e0-a15b-d9b13406e5d0,Kathy Wall,19,Male,Lake Amanda,2021-10-15,7987d489-37fc-415b-a959-f682779f3407,Harness Impactful Bandwidth,32.45,2020-12-26,3.8
+6605af32-63d0-4bf2-86fd-74118df27ceb,Jennifer Dickerson,39,Female,North Christopher,2021-11-12,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,93.45,2021-04-09,1.2
+4ff11ab3-31d6-4ec9-aade-64f0eb299300,Barbara Boyd,29,Non-binary,West John,2020-04-08,80587f52-8abe-483e-8ccf-5623e09a3a86,Morph Back-End Schemas,73.1,2022-10-07,3.6
+681ec9d2-26f7-440d-8902-9111156f2a9d,Gary Barnett,25,Non-binary,Andrewfort,2023-11-16,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,1.14,2020-09-23,6.0
+e7158ccc-4047-4fa4-a73d-2497273e73c9,Matthew Allen,53,Male,Brianland,2020-12-29,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,15.19,2023-10-21,2.7
+1017a9a8-5b3e-4997-a01c-fac92f07457a,Benjamin Smith,27,Female,Cartermouth,2023-10-05,0233a0a9-3428-4dfc-b308-206a6a129e4a,Scale 24/7 Mindshare,3.48,2020-04-15,8.3
+22e05663-ec19-47db-ba77-b773072fe5e0,Lindsay Reed,37,Female,Davismouth,2020-07-01,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,24.11,2020-01-14,2.9
+121824f5-cc1b-4692-8844-0e5b3ecc39d5,Anthony Figueroa,52,Female,Maryside,2020-12-28,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,99.86,2023-12-02,1.4
+42647f33-c0bd-4cf6-990b-1d66b354bf56,Rebecca Johnson,27,Non-binary,Brianport,2021-04-09,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,91.39,2024-06-03,4.0
+a99d1601-3085-4260-9d32-5cfdd295b49c,Theresa Munoz,29,Non-binary,Stephenchester,2022-03-06,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,52.57,2022-09-17,7.8
+d9b36178-af5f-466d-be42-36099a06e83b,Ashley Bird,26,Non-binary,West Thomas,2023-06-11,e92b2c62-915f-40d9-816c-ddce7db54064,Cultivate Killer Niches,84.61,2023-04-18,3.5
+68ea8f6b-c87d-43ac-941c-409a272aac6c,Eric Andrade,51,Male,East Grace,2023-05-04,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,9.34,2022-01-10,1.7
+8cdd1abf-df96-4eaa-84ff-3c050b54bd0b,Larry Brown,58,Female,South John,2022-02-05,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,29.71,,1.1
+10e2a27b-d00b-45ed-9b74-ae89d61f7038,Kyle Woods,53,Prefer not to say,Mendezmouth,2021-03-05,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,70.42,,2.9
+7fe3f9b1-07ab-493a-872d-0ef1340ff2a1,Zachary Perkins,38,Male,Scottmouth,2024-05-15,d27df333-38e7-4dfa-b2aa-04ee72d433f5,Synergize Seamless Paradigms,53.43,2023-03-11,1.9
+5f21be04-c128-434e-8bd8-a3f809cdd095,Randy Wilson,41,Non-binary,West Carrieborough,2023-09-02,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,69.62,2022-05-16,4.0
+ca431a44-e7c4-4df7-ad3a-e6036993b2ad,Connie Delgado,36,Prefer not to say,Amyhaven,2020-10-28,f54773c7-b1d6-419e-a2b1-5cd16bbb2ad7,Engineer Mission-Critical Experiences,80.7,2022-06-09,5.1
+d50e9924-bc24-4f74-bcbd-5430c4a796fc,Carl Hunt,23,Male,Hardybury,2022-03-08,5a97a917-18f3-42a2-8dfa-5e56e1f59973,Innovate Robust Roi,9.31,2022-09-16,2.6
+f8ae2820-1ccd-4b51-9094-2d1c9fac69a0,David Lewis,38,Male,Lamberthaven,2023-10-21,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,34.66,,7.3
+1b50b3dd-a778-4e88-8fc5-5a1dff4f790e,Natalie Smith,56,Female,Jerrymouth,2022-08-03,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,39.75,2020-02-15,5.1
+bf217cb0-9bae-4115-aae6-75e9cda4e961,John Shaw,49,Non-binary,Johnmouth,2023-10-02,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,98.54,2023-03-02,5.3
+e7508f2f-a61d-41b1-86d0-96e59757a722,Teresa Hancock,25,Non-binary,Lake Brianton,2021-12-13,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,84.76,,6.3
+3dd898b6-432b-4881-95d5-cda2417ce46d,Judith White,18,Female,East Karen,2021-06-17,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,37.65,2022-06-05,3.1
+30144618-f24b-400a-b832-36f1fb9b3224,Heather Sanchez,27,Male,Swansonland,2021-03-15,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,16.24,,6.6
+4ee20080-6c46-4525-9526-31b26cfceb94,Gloria Gill,45,Female,East Laura,2022-02-04,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,60.73,,9.5
+8275e4b9-9a26-4012-94af-631d3a242cd6,Alexis Jordan,20,Prefer not to say,East Christy,2023-04-14,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,21.5,2021-06-02,8.0
+cd855b0f-805f-43de-bc4a-058a70b4fc79,Amanda Rivera,21,Non-binary,North Amy,2021-06-19,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,14.58,2023-04-03,2.1
+9c8651f8-1860-4d48-9726-22cc8b0dd154,Monique Torres,27,Prefer not to say,Lake Kennethfurt,2022-05-20,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,22.58,2023-03-21,2.3
+6ae2625b-c5b6-4dfc-83a7-a2ab6ea8bad3,Linda Frazier,32,Non-binary,Timothyville,2020-02-08,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,78.46,2020-12-16,6.1
+84023ec9-5021-4207-ad19-ee292dddfb00,Amber Lutz,23,Prefer not to say,Port Lisa,2020-05-16,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,0.85,,1.7
+c1976c0e-4ed3-44f6-bc7f-5160513cfc10,Micheal Gonzalez,33,Non-binary,Willieburgh,2023-04-28,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,68.57,2023-08-15,2.8
+61f1637e-8d5a-4cb8-ac01-2cdc3d913653,Sandra Burns,48,Female,Leonardmouth,2022-02-13,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,68.09,2022-12-11,8.2
+71318d60-bfea-441d-81fd-50668a18110e,Jessica Hernandez,32,Prefer not to say,East Alexishaven,2021-10-10,5917be82-998a-4d76-bac6-51960486fa0b,Benchmark Clicks-And-Mortar Supply-Chains,86.13,2022-11-06,8.1
+beffd789-3239-4ad7-95e3-06c557aaf289,Angela Osborne,31,Male,Samuelmouth,2021-09-12,ae20d889-0036-492c-9d9c-7a789fe82a8e,Leverage Ubiquitous Bandwidth,21.43,,8.8
+7c55b7b2-b613-421e-860e-a7545f0c464b,Lauren Stevens,51,Prefer not to say,Hollandfort,2023-02-15,d27df333-38e7-4dfa-b2aa-04ee72d433f5,Synergize Seamless Paradigms,49.54,2020-08-02,7.2
+7e95f2bb-80e8-48ac-bdc3-b568573b7032,Tyrone Chung,23,Male,Nicholasmouth,2023-09-08,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,55.8,2021-02-27,5.4
+f4ec9092-fbd5-434f-9fa4-0fcb3d642a8a,Madison Aguilar,51,Male,Lake Colleen,2023-01-09,7987d489-37fc-415b-a959-f682779f3407,Harness Impactful Bandwidth,78.09,2022-12-10,8.3
+8d55ce95-e8b5-4730-b16c-6af2830deb29,Donna Johnson,35,Female,Lake Ryan,2022-11-23,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,2.21,,4.0
+de200b20-0f89-4612-ab87-c676e6587254,Mark Daniels,55,Male,North Bethanyfort,2021-06-03,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,23.13,,9.1
+3470d017-942d-4ab0-a26a-155c08bcf0a0,Kenneth Adams,25,Non-binary,Port Donna,2021-06-21,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,90.86,2024-05-27,8.7
+23335bf3-1e6e-4c05-a2eb-4c4d05eed284,Kristen Hall,46,Prefer not to say,Delacruzmouth,2024-01-13,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,83.47,2023-08-15,7.1
+64a43598-b1d2-4823-a684-9c9d2b7b3ff4,Emily Collins,59,Male,North Jeremy,2020-04-09,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,99.4,2024-03-24,8.9
+ef31be78-5dad-4c1d-8b28-5b97445a4876,Sonya Turner,32,Non-binary,West Alfredfort,2020-05-15,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,84.13,2023-07-30,1.8
+d54efeb9-da30-4ede-b943-d965f920b3f6,Erica Pace,44,Male,New Anthony,2020-09-17,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,92.51,2021-02-14,6.9
+5858883f-a8e5-43eb-a0a7-20260d441e34,Robin Miller,19,Male,East Michael,2020-02-29,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,55.44,2021-09-25,9.4
+1244cdc4-4590-4430-b5d3-a6f7e4b360ae,Leah Gardner,31,Male,Lake Mitchellview,2023-07-25,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,83.6,2021-03-14,3.0
+90f32f83-469a-4101-b54e-9f1a34837ada,Bryce Taylor,57,Female,Masonberg,2021-07-11,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,4.67,2023-08-19,3.7
+55bef7c0-c278-45bf-857b-d138bba5893a,Kelly Gross,22,Male,Markmouth,2021-02-22,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,21.99,,8.5
+3c144870-621a-4a2d-a872-141fa0dea25d,Michael Peters,38,Male,Lake Josephside,2020-09-05,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,27.69,,8.5
+1f88b9cf-002f-4eef-9f0d-45f3c7cba962,Christian Potter,25,Male,New Stanleyside,2023-01-07,0cb476b7-2fba-4aa0-9e24-6601672afe2c,Drive Bricks-And-Clicks E-Business,14.77,,7.6
+359bdf1e-3a69-4549-bccb-29cdc1dcea64,Nicole Garcia,55,Prefer not to say,Shannonton,2024-01-19,8a488d5f-ab40-45d6-9667-7e68cfdf5943,Visualize Integrated Portals,64.66,2020-02-22,2.5
+e72bccf5-6360-44d9-8b34-3df0b15420ce,William Brandt,47,Female,North Seanstad,2021-02-22,d27df333-38e7-4dfa-b2aa-04ee72d433f5,Synergize Seamless Paradigms,23.54,2024-05-26,8.0
+280e2073-20d3-4aee-9fbc-b83b4061ea67,Meredith Moore,57,Non-binary,Lake Thomasshire,2023-01-24,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,97.16,2021-09-21,5.2
+6d14d062-db6d-4a08-8597-4504ab3c1ad2,Rachel Vasquez,50,Male,Port Kimberly,2023-03-03,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,71.84,,9.6
+d4452fbb-ce76-41b7-9dbe-615dc28581d6,Charles Cole,53,Male,Lake Thomas,2022-09-07,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,5.93,2023-03-20,5.9
+9f90b253-a914-4608-a6c6-b7b89bd51e6a,Jeanette Hale,18,Non-binary,North Christopher,2024-05-24,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,66.95,2020-06-04,3.2
+0911a1b2-edd4-4531-a5ab-836e889777e5,Christine Vaughn,28,Female,New Gerald,2021-06-05,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,26.96,2022-07-19,3.6
+fb2c47b4-bb71-41b7-b798-bb0a281c05bd,Joseph Doyle,55,Female,East Amybury,2022-06-11,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,28.57,2020-10-18,9.4
+ae2db68d-4f96-4e3d-ab4e-c29df0aba89b,Christina Mccoy DVM,24,Male,Georgeberg,2022-06-22,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,51.63,,2.2
+921efca6-b3ad-48c7-ab30-fe8a9f7e31f7,Lori Cooper,35,Male,Karenfurt,2022-10-03,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,99.37,2021-04-11,6.2
+0bf65c74-977a-4a69-92f6-4361c5cee4a4,Debra Fisher,50,Female,West Aaronchester,2020-11-17,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,26.94,2020-08-26,8.4
+fcba0d13-1729-4452-99b0-c0e95afe85a6,Mark Ramirez,50,Non-binary,Port Stevenbury,2022-03-10,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,22.89,,9.9
+8c3c98a5-a680-47fb-b204-18eadd9e18e4,Richard Thomas,23,Female,East Johnshire,2021-06-21,6c74e326-a37e-4715-8837-7bd1257ff33a,Morph User-Centric Schemas,2.1,,1.7
+aa2fb489-0fe8-4f4c-8b62-8e124076fdbd,Steven Warner,42,Non-binary,West Susan,2023-12-31,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,18.78,2020-03-06,1.2
+04c88910-6ef2-42f4-b09a-fb4797aabf51,Diane Smith,33,Prefer not to say,Elizabethburgh,2023-03-22,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,53.09,,1.4
+06061fbd-ac14-45bf-afe3-48bf67e59452,Marcus White,30,Non-binary,West Paul,2020-10-08,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,30.88,,8.7
+3702f30a-1053-464b-9a72-9539e83318d9,Carol Dennis,25,Non-binary,Port Michaelland,2023-03-30,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,35.39,,3.7
+1147e5fd-284d-4609-92c9-7a92f3d2909a,Jason Rodriguez,51,Female,Davischester,2022-02-11,659e3086-ea5c-48c7-8672-76101344972d,Orchestrate Robust Systems,91.48,2024-03-07,5.8
+7bcee815-8c07-4bf3-be11-981b990a6ac8,Angela Flores,18,Male,Petersfurt,2021-08-12,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,4.75,2020-08-12,3.9
+4504bc33-93b2-4b36-b375-408d71248f68,Juan Pearson,59,Female,Jessicaberg,2023-05-30,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,76.15,2020-01-20,1.7
+f91b5432-f608-4056-add3-4402d0357580,Kyle Moody,53,Male,Tammyfurt,2023-04-30,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,70.16,,9.5
+df5caeb6-fd2c-4913-946d-95ff565a07d2,Teresa Zamora,58,Non-binary,Edwardsstad,2023-03-12,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,97.4,2024-03-27,2.6
+764f6c57-ea2d-440f-bf5b-8d17016f364c,Shannon Hayes,22,Prefer not to say,North Johnstad,2020-08-13,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,89.95,,1.7
+f17b40a1-e6fe-4291-a425-83e858681cb0,Heather Pacheco,43,Male,South Leslie,2024-01-22,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,0.39,,3.8
+1021ab0f-6df2-4d43-9f76-2a6df66b1c90,Scott Johnson,24,Female,Alexborough,2021-07-18,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,45.76,2022-03-09,3.7
+b86c4b7c-3ad5-4ae6-a5b8-c97d8ee2f392,Jeffrey Barker,26,Female,Evanhaven,2023-04-24,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,47.86,2020-09-11,3.0
+95d2dd34-4eb0-4b25-be88-82a55c39e23c,Rebecca Bailey,18,Female,Lake Eric,2024-02-05,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,55.1,2022-04-10,6.7
+e1b09800-b764-47d8-9c19-e728a291e71e,Angela Joseph,30,Prefer not to say,Faulknerton,2020-11-18,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,67.07,2022-06-16,6.6
+bea2d8d9-1cf1-4434-8bee-c7340b809ebe,Mary Morgan,37,Female,Jennachester,2024-04-04,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,10.63,,2.0
+d31b56ac-303b-4779-a9f7-8a1330238763,Jill Nash,53,Non-binary,Brockmouth,2021-11-08,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,58.52,2021-05-14,2.1
+609f673f-db1b-4712-aa03-4237118652df,Dennis Compton,49,Prefer not to say,Goodwinberg,2023-10-18,659e3086-ea5c-48c7-8672-76101344972d,Orchestrate Robust Systems,51.45,2021-09-28,6.3
+ef29c4d5-d55f-4e37-a50f-d9accc5ec035,Courtney Thompson,54,Prefer not to say,Stephaniemouth,2021-08-15,659e3086-ea5c-48c7-8672-76101344972d,Orchestrate Robust Systems,89.05,,9.5
+a098906b-61d0-480a-9fb3-8f39eb2c73c6,Joshua Lawson,52,Female,South Courtney,2023-06-08,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,96.63,2021-04-12,7.1
+44daf53b-1159-4591-817a-93e6c287f568,Diamond Escobar,43,Male,Lake Joseph,2023-07-05,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,98.32,2021-02-20,7.5
+55811bdb-c65e-4ffd-8d89-bff85108ae12,Aimee Patel,30,Male,New Amandaton,2023-01-10,61138c92-c2f8-4535-86eb-ebe358dd38f8,Transform Out-Of-The-Box Schemas,56.4,,1.4
+8c767043-a88e-42f2-83e1-510a91eb0c18,Andrew Martinez,43,Prefer not to say,Littlemouth,2024-04-28,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,41.01,2023-02-13,2.1
+2a749592-f730-4825-938c-8a756930126a,William Williams,38,Male,Port Joseph,2021-07-23,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,91.22,,1.5
+9a22ac18-ee69-41e2-b49d-c5b6f51dc47f,Jacqueline Dorsey,26,Male,Lake Patrickton,2022-03-05,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,81.53,2021-10-28,9.6
+70434f20-09dc-4819-95cd-a28c7f03e1a9,Heather Everett,54,Female,Port Bryanmouth,2022-06-09,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,65.6,,1.5
+7ab1d2dd-0ee6-4ec8-827d-92e462ea9ed5,Matthew Castro,33,Prefer not to say,Port Joyceton,2020-12-09,c7da02b4-a356-48d3-bb30-1f37bb542a8f,Maximize Innovative Platforms,71.97,2021-03-30,7.1
+95a71fb2-a2f4-4f53-841f-3cad7b96e6c9,Joel Jackson,59,Female,South Kendra,2022-11-17,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,98.14,2021-05-23,5.3
+efec5151-64d4-41ee-9ab7-9adc389bcae2,John Boone,42,Prefer not to say,Powellside,2021-01-02,7987d489-37fc-415b-a959-f682779f3407,Harness Impactful Bandwidth,76.9,2022-05-23,1.9
+e33e00fc-b019-400f-ab04-0323b793c66c,Walter Sanford,22,Prefer not to say,New Eric,2023-12-30,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,16.29,,9.4
+851c1b7d-e4bb-40d7-8cf2-47fde39c0018,Jessica Torres,51,Non-binary,Jacksonmouth,2022-11-09,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,12.85,2020-07-12,8.6
+ce56c3b6-7402-442b-9674-a0f729dfccf6,Jeanette Brennan,22,Prefer not to say,Port Darlene,2022-06-13,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,50.9,2023-10-23,4.5
+6f82e64c-ede7-43f3-8dee-dbb0833fe6b3,Jermaine Graham,35,Female,New Johntown,2021-07-25,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,38.74,,4.7
+0206f640-679c-4524-97eb-51fa368add28,Sarah Frazier,60,Prefer not to say,South Catherine,2021-04-24,61138c92-c2f8-4535-86eb-ebe358dd38f8,Transform Out-Of-The-Box Schemas,12.59,2020-04-01,7.7
+7d76e41b-b583-46fe-9cce-fa786d88cca2,Ashley Little,41,Non-binary,Campbellville,2024-02-06,5a97a917-18f3-42a2-8dfa-5e56e1f59973,Innovate Robust Roi,18.54,2020-05-10,6.3
+ce1febb5-3130-46f0-9d42-45655c40c1b5,Marcus Deleon,25,Non-binary,Tracyburgh,2021-10-13,d27df333-38e7-4dfa-b2aa-04ee72d433f5,Synergize Seamless Paradigms,86.66,2021-04-14,9.6
+700307e0-93c8-4e9a-b1c6-511135593585,Aaron Lopez,33,Female,Leslieshire,2021-08-19,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,39.34,2023-03-20,8.9
+49a05f0b-4940-41ca-86fb-a891b079788c,Susan Reeves,56,Male,Lake Laurenport,2024-05-24,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,32.08,2021-05-26,3.5
+edd3129c-2e1f-4d78-b298-8cc5643e7963,Patrick Johnson,26,Male,Williamschester,2024-05-21,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,36.04,2021-09-10,8.0
+2bdd791a-c20a-4b2f-b900-9848002247a0,Ashley Ward,26,Male,Martinhaven,2021-11-19,659e3086-ea5c-48c7-8672-76101344972d,Orchestrate Robust Systems,97.37,2024-04-09,1.0
+f606c0e1-e3d9-4971-a702-4e66df7eb71e,Madeline Reed,42,Non-binary,Jenkinsmouth,2020-06-04,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,79.54,2021-02-01,4.6
+c0af83d9-7615-4e06-8c7c-86853e7a4e2f,Jeffrey Kirby,49,Non-binary,South Jason,2023-09-08,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,65.52,,4.9
+61df9418-8590-4595-8344-e80e2f2de0b6,Monique Murphy,34,Prefer not to say,South Tracy,2024-03-12,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,40.04,2020-08-04,5.1
+ed7f196e-f99e-4056-94dc-1e058122e763,Jenny Smith,26,Prefer not to say,Herreramouth,2021-10-11,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,82.1,2021-06-02,1.6
+a8e217c1-d49e-458e-a2dd-220b0759a28b,Lucas Chen,46,Female,Bestland,2020-04-19,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,72.27,2021-01-11,2.1
+a833adc0-0727-4987-a03b-d51f64c4e7ca,Gary Hale Jr.,22,Male,Clarkmouth,2021-09-01,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,55.85,2022-08-23,5.3
+4f306633-937b-467c-a16d-84d98a117b50,Scott Carlson,51,Non-binary,Graytown,2021-03-22,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,29.62,2023-08-12,8.8
+f1792012-9b2b-45d1-8385-dd1cb0cbb41e,Nicholas Harmon,20,Female,Fernandezview,2022-07-30,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,17.29,,3.0
+94e1cead-d331-4d92-a03a-547645e0f0aa,Jasmine Villanueva,30,Non-binary,Tinaland,2023-04-16,ae20d889-0036-492c-9d9c-7a789fe82a8e,Leverage Ubiquitous Bandwidth,98.77,,6.3
+ee23a48a-2759-4e15-ac15-160d712997e4,Lynn Ryan,18,Female,Justinhaven,2021-08-17,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,64.65,,2.2
+c1c58768-91b0-4c95-b9b8-0a66d532b02b,Sue Jackson,39,Female,East Stacy,2023-01-21,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,2.29,2022-09-22,8.8
+1a5d0e38-3640-4af6-b9d9-fbf51436adba,Nicole Butler,36,Male,Riveraborough,2022-02-15,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,88.41,2021-12-10,6.6
+c036d9c9-a282-4bcc-acf5-3bdb0c2ee722,Garrett Miller,28,Male,South Kimbury,2021-09-20,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,85.61,,3.6
+b9e7516c-cf34-4a75-8c14-cc9b56c37101,Jennifer Long,55,Non-binary,Thomasport,2023-07-28,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,48.29,2022-04-27,2.7
+a735ceba-4f0c-42c9-945e-e79b6c05a526,Sabrina Ingram,30,Male,Popeburgh,2020-03-20,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,60.27,2024-06-04,6.4
+240aeb4a-c9e3-45fb-b3e4-58c67e0b147d,Mary Gilbert,21,Female,Port Michaelshire,2023-08-30,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,75.96,,4.3
+caff645e-761a-4199-a0e8-97aeeccc0814,Amy Willis,30,Male,Mcdanielborough,2020-03-28,f54773c7-b1d6-419e-a2b1-5cd16bbb2ad7,Engineer Mission-Critical Experiences,0.28,,2.6
+a035f9c6-be29-4318-a0c5-fa53b8965d3d,Sydney Brock,33,Female,North Brandon,2022-06-28,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,7.19,2021-05-05,5.1
+9400697f-0c43-419b-90a2-9bf6e22524d2,Bobby Bradley,24,Male,Chavezborough,2021-07-24,07394091-05a8-48fc-90d4-88d98536c10d,Transform End-To-End Niches,30.79,2023-11-01,2.6
+2f4c1211-3ea2-49f2-9825-53b134c18976,Christopher Jackson,30,Male,New Matthew,2023-12-25,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,50.91,2024-03-24,7.8
+48b677e4-ce86-420e-aa0c-7a6b9b542ed9,David Hansen,59,Non-binary,Rowlandville,2020-02-09,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,56.19,,1.8
+277caea0-a850-4e1b-b4cd-55754610452d,Elizabeth Livingston,23,Male,Brooksshire,2020-05-04,80587f52-8abe-483e-8ccf-5623e09a3a86,Morph Back-End Schemas,14.12,2021-03-20,2.7
+14a1f9c3-c049-4a44-a966-9ab2588de78b,William Owens,24,Non-binary,Suarezland,2023-01-25,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,63.74,2022-07-24,8.3
+a1b1ec6e-efc2-4888-8b34-63f7c67277c6,Kirk Romero,24,Female,Johnsonton,2020-05-06,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,14.51,2023-05-13,4.3
+ff54e314-68be-44b2-a2dc-60173f3bbffd,Stephen Yates,53,Female,South Ericatown,2020-01-23,5917be82-998a-4d76-bac6-51960486fa0b,Benchmark Clicks-And-Mortar Supply-Chains,16.53,2023-08-20,1.9
+ddfe313a-8a4d-4a09-9052-6c768b6c32bc,Robert Luna,45,Non-binary,New Teresa,2020-05-17,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,51.3,,6.2
+5843c64b-2056-455e-a18b-26cbdd7f9d52,Steven Edwards,24,Male,East Gina,2021-10-06,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,78.65,2020-08-04,7.9
+1b97c8f2-0aa6-4ed4-b6a0-5a0484769433,Sheila Collier,56,Non-binary,Benjamintown,2020-01-27,0233a0a9-3428-4dfc-b308-206a6a129e4a,Scale 24/7 Mindshare,7.31,2021-04-07,8.5
+a46dd263-f1ae-4e66-9499-838f90fc5bfc,Jeremiah Johnson,30,Non-binary,Port Michael,2022-06-26,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,73.59,2022-01-20,4.3
+e997b20c-3ed8-493a-a83e-d477682c0a89,Samantha Bartlett,37,Female,Port Brittanyland,2022-07-23,cd23da36-cf50-41fc-b28e-29158e98b309,Reinvent Revolutionary Partnerships,72.8,,7.5
+b7766dae-bb25-41ca-ad92-539fd4cd43de,Tracey Taylor,54,Male,Shermanstad,2023-08-15,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,11.23,2021-07-31,5.3
+eaa122af-b0b8-4ebe-bc50-af6dd039d59a,Barbara Watson,21,Male,Edwardton,2021-01-08,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,30.63,2021-08-15,1.0
+8e35ae6a-0cf2-4b15-a866-026de22b20d0,Nathan Thomas,43,Prefer not to say,Shawfurt,2021-04-24,61138c92-c2f8-4535-86eb-ebe358dd38f8,Transform Out-Of-The-Box Schemas,18.71,,9.5
+88657bd0-933d-4355-a07f-b1056eb99f40,Jesus Sexton,47,Female,Lewisfort,2022-04-08,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,20.78,,6.5
+389b50bd-b4d4-473b-970d-8497ee4fdab4,James Ballard,35,Prefer not to say,New Reginaborough,2021-02-07,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,77.98,,4.7
+70e6fd8b-b351-4129-af58-a9b08f7e9cd9,Melissa Wolfe,50,Non-binary,Huangmouth,2020-11-15,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,33.22,2020-11-18,5.8
+89879614-5b54-4210-875f-e76265d7c285,Gina Harrington,36,Prefer not to say,Estesbury,2023-10-29,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,4.37,2023-12-03,1.5
+03d7fded-7ede-458f-8f16-8fa2da197385,Jade Williams,27,Male,South Jamieton,2022-11-09,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,65.48,2024-04-20,7.2
+36ffb1a2-ad3d-4527-b080-5c71937d1232,Steven Young,33,Prefer not to say,Lake Michaelbury,2020-08-30,5a97a917-18f3-42a2-8dfa-5e56e1f59973,Innovate Robust Roi,53.87,2022-08-19,7.5
+c4a139ee-a0b8-437d-9374-2358b26e79a1,Rhonda Taylor,33,Non-binary,Lake Sara,2020-02-14,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,67.17,2023-07-11,2.6
+f9f3e028-403c-4b54-ad2c-59540f043545,Christopher Baker,23,Non-binary,North Christopher,2020-03-15,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,65.52,2023-08-27,6.4
+3f7ea36d-9de7-4bfe-b788-4ff2cb172715,Kevin Williams,23,Non-binary,Rosshaven,2023-07-28,00096c59-ad88-47d7-9e85-b5d365ebe7f0,Drive Dynamic Eyeballs,28.72,2022-04-20,3.0
+f8b62d7a-e2c8-4bc1-ba46-94d45414476c,Mario Wilson,58,Female,Stephanieburgh,2024-03-31,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,5.39,2022-09-20,9.2
+33fce3d3-c4aa-4152-9a8b-32c2cc0ce8e5,Alan White,48,Female,Brooksborough,2020-01-09,e92b2c62-915f-40d9-816c-ddce7db54064,Cultivate Killer Niches,79.23,,3.1
+3d50af03-acd5-41d5-bb7b-49095efb18c5,Spencer Meadows,44,Non-binary,Wilcoxshire,2024-04-03,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,61.39,2020-08-29,8.6
+13c0a5a5-3f20-4651-a630-d22a1eff7e25,Stephanie Murray,30,Prefer not to say,Whiteland,2021-12-04,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,79.93,,6.4
+2f284691-80a4-495a-aa82-8be0b49d945d,John Callahan,51,Female,Smithburgh,2023-02-15,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,89.14,,8.5
+f9c0e95e-c97a-4847-9f13-0bbac76c1192,Edward Green,38,Non-binary,Williamsshire,2020-10-10,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,55.68,2020-11-18,3.4
+ea77bfed-ff39-4eee-8269-cbdddec9fbb1,Stephen Jones,20,Female,North Scott,2023-02-02,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,75.42,,1.5
+339c790f-aafa-4693-8cd1-b6c60c1f74cc,Ana Shaw,59,Male,Lake Derek,2020-11-14,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,38.55,2023-05-07,7.8
+f623351f-440f-410a-88ce-881346955cab,Paul Mays,33,Male,Newmantown,2024-01-14,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,40.0,2021-12-03,6.4
+ce366fd3-77c8-4423-b4a8-99ec6354fa9c,Andre Lester,38,Non-binary,Martinezstad,2020-01-15,8a488d5f-ab40-45d6-9667-7e68cfdf5943,Visualize Integrated Portals,35.58,2020-04-05,10.0
+b559e973-d240-44b1-9032-74b1d6382043,Susan Harrison,52,Non-binary,North Ashley,2023-05-23,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,87.8,,9.4
+914a7e73-bf0b-4f20-8542-9a81fb3933ba,Cynthia King,18,Non-binary,Wilkersonhaven,2023-06-14,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,30.82,,5.5
+104cb794-078f-470d-b81a-4bb8165443d8,Bethany Bowen,31,Female,Sherryport,2020-04-03,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,24.62,2022-01-05,5.3
+5d0a0357-830e-4f78-9cfd-d0f78938c20b,Daniel Villarreal,48,Prefer not to say,Austinmouth,2022-02-20,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,72.55,2021-10-08,5.3
+8713153f-2d0d-44c8-bffe-e0f714d382a1,Joseph Wright,60,Prefer not to say,South Anthonyville,2020-09-20,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,68.42,2023-12-11,6.4
+29f1b57a-c713-4d3f-90a2-cde7c1e4c75f,Jillian Weber,19,Non-binary,West Davidburgh,2023-07-04,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,40.33,,8.2
+09a385a6-aed8-4548-ae63-f758d2b2dd03,Jessica Page,43,Female,Toddside,2022-10-03,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,11.81,2022-03-10,4.5
+67709007-b75b-496e-a1ac-1108b6b4b49e,Christopher Irwin,21,Prefer not to say,Granttown,2020-11-01,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,48.6,2022-05-04,3.5
+f83ce409-7813-476a-b0ef-f0381cc6e5d4,Kylie Mclaughlin,25,Female,Seanland,2022-11-21,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,45.14,,9.8
+a37182f5-e585-4d09-89db-a79cd7d26e98,Lauren Martin,39,Male,Lake Willieshire,2021-08-10,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,42.03,,9.6
+83967fdb-d5f7-4a8e-b515-5aa974dcac29,Christopher Johnson,58,Male,Lake Sarahaven,2021-11-13,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,26.38,2021-06-04,5.0
+edf4b0b0-3bb2-46fd-9c11-defe91fa5b7b,Kyle Houston,59,Female,Smithmouth,2020-11-05,80587f52-8abe-483e-8ccf-5623e09a3a86,Morph Back-End Schemas,69.6,2020-04-30,7.5
+04b5dfcb-23c2-475d-9f17-1d36c1cf014c,Debra Moore,19,Female,West Craigborough,2022-03-02,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,69.79,,3.0
+0ca5e874-9afb-40e6-aaa9-b1f0aa56d799,Mrs. Cynthia Brown,33,Male,Santoshaven,2022-10-26,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,32.87,2020-03-22,2.9
+055bccda-45f9-4293-80a9-d30496ff5faf,Laurie Carroll,32,Female,Leehaven,2022-07-25,29e9163c-5043-4af2-a803-1927f7499bfd,Empower Sticky Mindshare,70.75,2020-10-07,8.0
+9564be95-cac2-4aa0-930f-1f3d6dce5de0,Steven Johns,59,Female,East Scott,2020-09-24,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,95.8,,9.1
+e943f1ac-99f8-4f33-be16-0fe46344b121,Joseph Hill,24,Female,Lake Kristinport,2021-06-04,7987d489-37fc-415b-a959-f682779f3407,Harness Impactful Bandwidth,64.12,,3.6
+b71cfc5e-ae21-4627-8ead-5c7a0a99cc64,Ralph Davis,48,Prefer not to say,East Markshire,2022-09-21,cd23da36-cf50-41fc-b28e-29158e98b309,Reinvent Revolutionary Partnerships,2.63,2020-08-26,9.5
+e7258f66-8112-42fb-9e27-a85a98d1675c,Shannon Campbell,46,Prefer not to say,South Julieview,2021-08-27,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,9.31,2020-11-07,7.6
+53789443-64a7-427e-bb0d-1ed76b94abea,Jessica Reed,30,Female,West Jessica,2022-03-23,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,91.96,2020-02-18,5.7
+6d9fe609-0882-4143-a04b-3a94ecaba097,Elizabeth Lopez,26,Non-binary,South Sethbury,2021-11-29,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,59.59,2022-11-02,9.0
+1a97e489-c5d1-40fc-9a0d-2406267466a3,James Baker,51,Non-binary,South Kevinport,2020-01-13,07394091-05a8-48fc-90d4-88d98536c10d,Transform End-To-End Niches,65.89,2021-09-01,2.5
+520982b5-5fac-4878-8285-1e7e18a38737,Virginia Ramirez,41,Male,West Eric,2020-05-24,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,8.95,,9.1
+b4930cee-4bf1-40c2-a5f4-5205df948481,Tony Gregory,38,Male,South Cindy,2020-11-29,80587f52-8abe-483e-8ccf-5623e09a3a86,Morph Back-End Schemas,21.45,2020-07-22,1.3
+f2c87d19-ce6b-425d-8054-3327377043a2,Brittany Marshall,60,Non-binary,Jameston,2020-10-01,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,71.09,2021-08-15,3.7
+8c47c17e-cf4e-47ec-bcbe-6ff038480c7d,Tara Cole,32,Non-binary,West Whitneyview,2024-06-09,07394091-05a8-48fc-90d4-88d98536c10d,Transform End-To-End Niches,63.05,2022-02-11,7.1
+a9149c76-f3f6-421b-9c7d-127381f7ecaf,Emily Davis,57,Male,Jenniferland,2023-01-31,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,44.41,2024-03-08,6.8
+b46595d2-8a7f-4f94-a1de-0cd509b7f935,Chad Saunders,23,Female,Acostamouth,2020-09-16,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,86.69,,9.5
+1b4b0689-d85e-4f51-bec2-b0aef7ee3400,Nicholas Price,36,Male,North Elizabeth,2022-06-12,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,39.52,2022-11-03,3.3
+c2e376c7-76b3-4574-a285-426c024d5829,Tracy Salas,30,Non-binary,Brownhaven,2023-06-25,5a97a917-18f3-42a2-8dfa-5e56e1f59973,Innovate Robust Roi,74.97,2021-12-03,2.2
+ab4f2602-4c0d-497d-937f-7b5d6675ca62,Peter Atkins,47,Female,Michelemouth,2023-03-28,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,83.19,2023-09-17,9.7
+7d96d93c-9d75-4eef-a2b3-22e30de4cf11,James Martin,29,Female,Floreschester,2021-09-01,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,62.38,2022-05-26,7.1
+720930f4-bf77-4a0d-a010-c7f226469601,Gary English,18,Female,Port Toddmouth,2020-10-27,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,29.48,2023-03-01,3.2
+3df4c54e-8da2-4377-9698-25fdf09cb2f8,Cynthia Harris,58,Female,New Brandon,2020-01-16,ae20d889-0036-492c-9d9c-7a789fe82a8e,Leverage Ubiquitous Bandwidth,79.8,,5.6
+686d31bc-8836-4a86-afaf-1e8331b2181d,Lisa Davis,46,Female,Port Marvinchester,2022-10-24,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,74.32,2022-02-05,8.6
+414dd84b-7a16-4829-9b04-b11ef9d54757,Michael Nicholson,58,Female,West Justinport,2022-08-02,07394091-05a8-48fc-90d4-88d98536c10d,Transform End-To-End Niches,48.61,2023-07-29,8.9
+ea29dc9f-eb44-4670-9ac7-7a976ad8335d,Lisa Arias,54,Female,South Saraberg,2024-03-03,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,32.17,,2.0
+37bc0e62-8b8a-4bdc-a2ed-db66e344dd69,Christy Kerr,36,Non-binary,Daniellefort,2024-01-07,cd23da36-cf50-41fc-b28e-29158e98b309,Reinvent Revolutionary Partnerships,59.35,2022-03-10,7.5
+032f097c-eda2-471e-81b8-82736ea887d9,Kayla Sullivan,47,Female,Yangland,2021-01-26,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,6.88,,1.8
+a3255ee9-2a66-495a-ad48-00106eda0831,Elizabeth Stuart,35,Prefer not to say,Smithland,2022-05-16,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,10.15,2022-02-14,8.4
+a100b792-22eb-4d4d-8aa4-6225c687b6c1,Danielle Richmond,31,Prefer not to say,New Kimberly,2024-01-14,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,64.06,2021-11-12,6.8
+4075c878-126d-48ef-8a48-efb0840d09e4,Blake Hart,33,Male,Port Joshua,2020-03-31,d27df333-38e7-4dfa-b2aa-04ee72d433f5,Synergize Seamless Paradigms,37.58,2024-05-24,1.4
+3bf35dcd-1623-4eef-8486-5c0947728d67,Michelle Williams,43,Non-binary,Roblesland,2021-09-26,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,39.23,2021-02-12,8.6
+b905ce6d-75d5-4912-828c-ddb77efc0db8,Caroline Castro,35,Female,Tylerfort,2021-12-22,6c74e326-a37e-4715-8837-7bd1257ff33a,Morph User-Centric Schemas,79.39,2022-10-16,9.1
+b6123acf-f566-4e7a-937a-d5bec1b4fb0d,Carla Davis,37,Female,South Margaret,2024-04-10,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,76.9,2021-04-03,7.3
+38a35ec2-beb6-4106-b0e5-226d641bf655,Eric Nguyen,46,Female,South Ashleytown,2020-12-13,0cb476b7-2fba-4aa0-9e24-6601672afe2c,Drive Bricks-And-Clicks E-Business,34.01,2022-12-10,2.2
+05b7b9a0-8f86-4a33-9834-511dd235f711,Clinton Sanchez,28,Non-binary,South James,2020-05-28,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,87.98,2020-04-28,7.2
+14305036-6fd1-4fea-af2c-aee8549bc04b,Tonya Ritter,31,Female,Port Dennisborough,2020-01-02,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,18.08,2024-05-24,3.7
+89a9799f-d67c-403d-b64d-54c9ba1b343a,Alan Davidson,45,Male,Michaelmouth,2020-07-30,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,32.53,2024-03-10,9.1
+3ee1d552-c111-4855-b344-01b31cf86107,Christine Lam,57,Male,Amyville,2023-02-14,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,1.22,2021-04-26,1.2
+265d5ce5-8b48-4f51-a6ac-3f327894b17d,Linda Conner,53,Male,East Latoya,2023-01-30,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,5.58,2023-04-28,9.3
+54add56d-a90a-4840-b66f-9e5001b2fe5e,Jodi Tanner,41,Prefer not to say,Robertburgh,2024-05-14,ae20d889-0036-492c-9d9c-7a789fe82a8e,Leverage Ubiquitous Bandwidth,89.19,,5.0
+ee3d34e9-5bbc-4cd3-aab8-5bd0ed007dee,Michael Doyle,58,Female,New Michael,2024-01-10,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,49.71,2024-02-09,4.9
+f2411e5a-0013-4b00-9e48-04bab7c720ba,Richard Schmidt,46,Non-binary,Smithburgh,2022-06-15,0233a0a9-3428-4dfc-b308-206a6a129e4a,Scale 24/7 Mindshare,97.1,2020-02-02,7.3
+bea8e2bf-5831-4c32-b31d-0c1a3339c0de,Alicia Garcia,36,Non-binary,North Brianborough,2021-04-12,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,98.11,2020-01-10,4.2
+ee656730-4c29-4ae8-af6a-0c91f8a8488a,Scott Browning,33,Female,Kylechester,2020-01-07,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,62.59,,8.6
+fc3f1ef6-27d2-4d62-ab1c-40a18ba2ae7d,Andrew Warren,23,Prefer not to say,East Heatherland,2021-01-09,e92b2c62-915f-40d9-816c-ddce7db54064,Cultivate Killer Niches,41.95,,2.7
+be0ebb44-f1c3-4469-a0eb-75c120ec6cb0,Raymond Dixon,46,Male,Thomasfurt,2023-05-02,6c74e326-a37e-4715-8837-7bd1257ff33a,Morph User-Centric Schemas,88.35,,1.8
+4a6066a4-80b0-4567-b3ec-cd59a9d1c504,Gregory Harmon,48,Prefer not to say,Sandraborough,2020-04-22,f13b00c1-9193-4ffe-bab1-0d45de34323c,Incubate User-Centric Eyeballs,48.51,,8.4
+2ad77698-5345-4692-9171-8243ecf1ad0a,Eric Farrell,48,Male,East Jamesburgh,2021-02-05,0233a0a9-3428-4dfc-b308-206a6a129e4a,Scale 24/7 Mindshare,75.97,2023-03-02,6.9
+2cfef37e-2c4d-45ea-86ef-979fb562d12d,Donald Mendez,27,Female,New Christopher,2021-05-20,5917be82-998a-4d76-bac6-51960486fa0b,Benchmark Clicks-And-Mortar Supply-Chains,77.25,,8.9
+2f2596a4-9b08-475a-b150-84e8609719ab,Gary Walsh,28,Non-binary,Christopherton,2020-02-11,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,98.41,2024-01-31,9.2
+81ab62af-e1ab-473a-836a-0b010d057cef,Nathan Knox,57,Prefer not to say,Porterport,2023-11-13,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,99.09,2020-02-28,2.0
+eb458ea9-12ff-48e7-be39-85e68565e1c5,Jeffrey Olson,24,Non-binary,West Davidborough,2023-07-28,cd23da36-cf50-41fc-b28e-29158e98b309,Reinvent Revolutionary Partnerships,77.36,2023-06-09,1.8
+8f38f1c5-9ab7-4c85-ae5e-49e1ec366dd6,Lisa Short,32,Male,Barrettchester,2024-06-02,00096c59-ad88-47d7-9e85-b5d365ebe7f0,Drive Dynamic Eyeballs,15.53,2022-02-28,5.7
+bef36568-f5a3-4477-a48f-9a6e6a758645,David Mora,51,Male,Smithberg,2023-05-19,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,17.4,,8.1
+43d81e38-7e00-44c4-b7b5-824b8cb73ba7,Donna Goodman,25,Female,West Christine,2020-01-02,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,56.46,2022-11-18,4.5
+5ce5edd9-66c2-4aca-b759-ce6137461558,Michael Moran,24,Prefer not to say,East Michaelside,2023-02-06,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,58.94,2022-05-15,9.0
+dd1bb75e-c718-4298-8874-2cd481a72f01,Austin King,31,Non-binary,Paulside,2023-07-03,f13b00c1-9193-4ffe-bab1-0d45de34323c,Incubate User-Centric Eyeballs,82.16,2020-08-29,3.5
+40366bed-7010-4dfe-a957-1cbdceab301d,Jonathan Hart,36,Female,West Amanda,2020-12-05,e92b2c62-915f-40d9-816c-ddce7db54064,Cultivate Killer Niches,76.51,2023-02-14,5.3
+d17cd9c0-de73-4da5-9fb7-eaf4dee08a8c,Christopher Wade,19,Female,Williamsborough,2021-04-01,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,49.96,,6.2
+b92401a3-e071-4315-8a52-f201c06c8aae,Dana Jackson,52,Female,South Fernando,2024-01-25,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,29.93,,8.1
+b4c582f3-475c-4827-8969-3fb13f2d66cc,Kyle Garcia,55,Male,South Ellenfurt,2023-01-07,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,54.83,2021-03-09,3.3
+a2b61338-1ed3-4d3c-a59b-8a082c16cf37,Laura Willis,56,Prefer not to say,Kellyville,2020-12-06,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,72.35,2020-04-23,8.3
+69a84714-3f02-40a7-a5df-34afd03e3707,Karen Sanders,56,Non-binary,Port Patrickshire,2023-05-03,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,33.48,2020-01-04,3.4
+91f132b4-451c-45b0-aa6e-804de4856534,Kerry Vazquez,59,Non-binary,Banksberg,2020-04-25,8a488d5f-ab40-45d6-9667-7e68cfdf5943,Visualize Integrated Portals,64.96,2022-04-13,1.9
+07bb0372-726c-4b39-b2ce-f6255b82dcbd,Francisco Nichols,25,Male,Lake David,2021-09-09,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,38.05,2023-01-26,2.4
+3eec2cd9-aae8-4be0-8cfc-7d6c73d9e822,Chad Ward,34,Female,Lake Maryland,2021-03-01,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,1.71,,4.1
+3a32ff5f-63c4-4f15-a06d-11003901af97,Alan Stone,59,Male,Virginiachester,2020-07-03,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,69.68,,4.6
+f0c14f7d-6746-434f-b2f1-f8037d087eff,Andrea Shields,54,Non-binary,West Traci,2021-05-02,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,29.21,2022-11-05,1.4
+3e5cfad4-926e-4894-a7de-e1872c237b5c,Tony Donovan,30,Male,New Stephanieberg,2021-11-11,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,47.25,2024-03-21,8.2
+d15b5809-c22f-4ff8-a031-7367077bb923,Elizabeth Morrison,28,Male,Port Scott,2024-02-01,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,47.05,2022-11-24,8.9
+51cd6645-1f64-4265-b206-8dfb9fd398f4,Ian Lopez,22,Female,Virginiastad,2020-11-11,6c74e326-a37e-4715-8837-7bd1257ff33a,Morph User-Centric Schemas,20.45,,3.1
+523caff0-279b-42d2-8ff9-a3849c4bc9c8,Lisa White,19,Non-binary,Lindseyton,2021-12-27,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,44.88,2020-08-29,6.6
+62c83348-b61d-44ae-8706-095c9fd8680d,Thomas Faulkner,42,Male,Davidsonchester,2023-04-08,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,5.9,2021-08-17,1.2
+bbdce4ad-f323-436d-b75e-8314dff85e56,Monica Bailey,60,Non-binary,Ronaldview,2024-04-25,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,58.57,,5.0
+44243174-3e1b-46fa-b648-0ba8531eebe5,Kendra Curtis,26,Female,Lake Christopherberg,2021-09-14,f13b00c1-9193-4ffe-bab1-0d45de34323c,Incubate User-Centric Eyeballs,47.67,2021-09-18,8.1
+6a551f27-ad5e-4fca-a0dc-f06391d5192c,Aaron Johnson,32,Prefer not to say,South Michelleburgh,2023-07-27,c7da02b4-a356-48d3-bb30-1f37bb542a8f,Maximize Innovative Platforms,26.53,2020-01-24,3.6
+6c64120f-5b1b-4ad7-be02-0cae01828f2b,Vicki Castillo,56,Non-binary,New Sarah,2021-11-22,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,12.14,2021-02-01,2.6
+ddb34bb4-02f8-4f54-a0e0-440616046a87,John Miles,33,Prefer not to say,Roberthaven,2023-12-06,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,16.94,,4.6
+03c8edfe-99e3-4898-9229-7d24c567ed45,Haley Porter,55,Male,North Kurtmouth,2024-03-08,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,18.74,2024-04-27,8.0
+3c0d9cb1-1b38-4a4b-9619-b2ea6b745a61,Joseph Hunter,35,Prefer not to say,West Trevor,2021-09-27,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,87.05,,1.2
+5a6f4faa-8f46-4c5b-ac87-c923ea39898d,Tyler Peters,33,Non-binary,North Williambury,2024-04-24,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,28.25,2022-10-19,6.8
+7fd54514-e662-4061-ba07-f66e16ce6c52,Robert Phillips,40,Prefer not to say,South Jakeside,2022-12-13,cd23da36-cf50-41fc-b28e-29158e98b309,Reinvent Revolutionary Partnerships,58.22,2020-05-29,8.9
+6050960f-a0c3-4742-bd8a-ec345bf1dd8b,Mark Barker,24,Non-binary,Collinsborough,2023-10-20,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,74.24,2023-02-15,2.0
+c18d9f9d-dfb8-499b-afb3-0d89bc9c92f3,Dennis Frank,23,Prefer not to say,Richardsontown,2022-02-14,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,78.89,2020-09-11,4.9
+be74ad13-4133-4eb3-9adf-d78655b35f3e,Nathaniel Walton,60,Prefer not to say,West Donna,2020-07-06,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,66.02,2023-09-12,4.9
+caebb98c-812f-4fdb-ba5f-7ede6fc370ee,Joshua Sharp,20,Non-binary,East Michael,2022-03-29,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,40.61,2022-11-22,9.7
+6a13bbd9-47f3-4c19-9573-aec65d5667f6,Randy Torres,57,Female,Longhaven,2022-01-08,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,35.68,2024-04-08,5.8
+0532362a-2a27-4e3d-9aa8-dee58dc3eee3,Kelly Henderson,39,Male,West Michaelfurt,2023-12-21,03a15296-f86b-47ed-b6ed-7afa8fef51d4,Visualize B2B Networks,5.73,2023-08-11,3.3
+fee0dcc9-f076-4960-8dba-c4b0fd4db409,Lacey Roberson,47,Female,Perkinsborough,2021-02-16,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,3.47,2024-02-14,1.6
+792aea61-6649-498b-b6ea-8af375b6e340,Matthew Edwards,32,Female,New Sara,2021-06-12,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,93.62,2021-01-28,4.4
+6e83ac27-a5cf-4661-a622-02182986af70,Alyssa Bennett,24,Male,East David,2023-04-11,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,72.97,,2.8
+9144684c-c5f6-440d-940d-c67c80837aff,Sarah Frederick,60,Male,Lake Michaelhaven,2023-02-24,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,25.75,2021-06-04,6.9
+a1ac8bf1-6d5a-4659-974f-178e36d8e2f5,William Suarez,55,Female,New Scott,2023-02-05,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,61.02,2021-11-20,9.0
+e94d9a12-90bb-4f34-9446-43c33bbd6789,Keith Walker,60,Male,Williamsburgh,2021-12-03,5a97a917-18f3-42a2-8dfa-5e56e1f59973,Innovate Robust Roi,99.12,,2.4
+c3674d92-7897-437e-a266-a777a7397a48,Alyssa Perez,47,Female,Samanthashire,2022-07-18,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,97.6,,4.4
+1c70320d-4068-41c4-b1eb-2c0c7c4db151,Matthew Mclaughlin,28,Non-binary,Lake Melissaberg,2020-06-06,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,71.67,,7.4
+5cc94e48-be22-4657-b404-1e7c29b1bb33,Katherine Alexander,45,Prefer not to say,Lake Spencer,2023-04-14,6c74e326-a37e-4715-8837-7bd1257ff33a,Morph User-Centric Schemas,84.1,2024-01-19,5.6
+0780e4cf-a5c5-45d2-bd52-48637dc11f00,Lori Harris,29,Prefer not to say,North Tom,2023-11-24,0cb476b7-2fba-4aa0-9e24-6601672afe2c,Drive Bricks-And-Clicks E-Business,13.79,2023-01-30,8.6
+15e8238f-b903-48a9-9d56-d5d070c916e3,Natalie Branch,31,Male,West Willie,2023-03-10,7987d489-37fc-415b-a959-f682779f3407,Harness Impactful Bandwidth,77.23,2020-11-18,3.7
+f7fdda2f-047d-4ec2-a837-c1fa7860262c,Robert Ortega,58,Female,New Susan,2022-08-21,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,58.27,2021-02-26,7.0
+cb74eb9a-49ab-4598-8de0-d0281491e096,Joshua James,27,Prefer not to say,Lake Michelle,2024-03-12,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,11.65,2020-05-12,6.0
+9b420289-57d1-47cc-9462-92acf64ea3db,Christopher Miller,46,Male,Port Vickie,2023-07-10,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,21.94,2023-06-02,4.7
+18e82788-c8a4-48f9-bac8-578ff194ef27,Casey Payne,54,Prefer not to say,Micheleborough,2022-06-19,8a488d5f-ab40-45d6-9667-7e68cfdf5943,Visualize Integrated Portals,66.0,2021-11-19,9.3
+f4057f00-89b0-4b44-9bf8-8963ed934098,Jeffrey Cuevas,35,Non-binary,Port Rhondaton,2022-12-28,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,37.28,,5.3
+a23c9de0-6cb7-4add-a5b6-51b9691120d0,James Roberts,35,Non-binary,Nathanielshire,2022-11-10,bd2ea89e-9fa9-4362-94a4-e623515c8208,Enable E-Business Technologies,39.53,2023-01-27,9.7
+c55805be-10f6-47ca-9a04-846721c314ab,Wendy Peterson,23,Female,Campbellmouth,2020-03-15,0cb476b7-2fba-4aa0-9e24-6601672afe2c,Drive Bricks-And-Clicks E-Business,22.38,,4.8
+a294ecd4-b935-445a-bdfb-d4135e8f5d3a,Jon Robertson,39,Male,Lake Evelyn,2023-04-13,cd23da36-cf50-41fc-b28e-29158e98b309,Reinvent Revolutionary Partnerships,1.38,2021-01-11,2.0
+90100d7e-bf83-4cde-9c83-3cd2f58d67a7,Joseph Gutierrez,20,Prefer not to say,Michelleside,2020-09-02,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,99.73,2022-07-23,6.8
+d40bd3aa-4173-4993-bfd1-dedceb2254e7,Amber Short MD,54,Male,Lauraburgh,2020-06-14,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,58.15,,4.9
+96df2f94-1aca-49bc-9883-536165ce12c0,Robert Simmons,36,Female,Lake Kevinchester,2021-09-11,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,74.54,,3.1
+ee3635c0-897a-4b9d-bc81-387f02b093c9,John Thomas,52,Non-binary,West Melissa,2022-10-25,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,27.72,2020-06-03,6.7
+7031ae6a-5add-4beb-b192-2211dc516330,John Barton,42,Male,North Coreytown,2020-07-29,0cb476b7-2fba-4aa0-9e24-6601672afe2c,Drive Bricks-And-Clicks E-Business,97.28,,7.1
+29723742-8ebf-4989-a58c-4706859cc477,Edward Sanchez,54,Male,South Jesus,2022-05-20,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,0.56,,3.3
+e6f3f022-b4a2-4b85-9e51-680e2dfb7cc3,Thomas Wright,22,Male,South Ana,2023-07-17,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,93.03,,1.3
+32571d51-0e22-42dd-b9ca-1ea4214ff0a1,Megan Jackson,37,Male,Nelsonmouth,2020-08-07,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,98.34,2022-11-07,4.8
+91d46aff-26fc-4731-94f5-5a92a7141ee6,Michael Baker,25,Non-binary,Millerhaven,2021-02-20,659e3086-ea5c-48c7-8672-76101344972d,Orchestrate Robust Systems,89.14,2022-01-08,8.1
+97d043ae-b701-439d-9d5e-0a5245561bcb,Erik May,55,Female,North Alejandro,2021-04-02,00096c59-ad88-47d7-9e85-b5d365ebe7f0,Drive Dynamic Eyeballs,11.27,2022-02-26,6.2
+93237442-a894-4405-94a5-8c4723ebdaae,Kelsey Stout,56,Prefer not to say,Andrewburgh,2023-01-14,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,77.4,,8.4
+a47c9a09-7ebb-4f38-8726-5ce1839388d4,Eric Murray,29,Female,Perezville,2021-02-01,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,92.83,2023-05-21,2.5
+ed3ca8e9-7f0a-4a7d-bfdd-591625a8fdcf,Eric Waters,37,Non-binary,Michelletown,2022-08-30,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,21.0,2022-02-01,9.6
+8bd3d2cc-1cb9-49c4-8f5a-4ab62476812b,Sharon Patrick,21,Male,Port Diamondview,2024-05-28,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,29.5,2023-08-17,6.4
+38df9b3e-5f6e-4b26-b828-bf406fc64db4,Kayla Burnett,36,Prefer not to say,East Diana,2023-06-22,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,98.5,2023-02-21,5.3
+1adeb7c5-c315-4fa8-bbe8-f17cfc1ccd9c,Rebecca Johnson,22,Male,Sarachester,2023-09-06,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,5.67,2021-01-19,2.2
+f0d2e06b-7f55-44fe-97a7-007ae047f856,Pam Stone,59,Non-binary,Dominiquestad,2024-05-29,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,29.78,2022-03-15,2.7
+8ed3fa46-b49c-4562-bbdc-8340e8b4e65c,Samuel Eaton,41,Non-binary,Lake Michael,2021-08-26,d27df333-38e7-4dfa-b2aa-04ee72d433f5,Synergize Seamless Paradigms,39.06,,4.9
+0fe83e2f-243d-4bff-a453-14470fe9d9f4,Kelly Fernandez,32,Prefer not to say,Jenkinsside,2021-12-02,0cb476b7-2fba-4aa0-9e24-6601672afe2c,Drive Bricks-And-Clicks E-Business,47.21,,1.6
+3ee8cf5e-789f-4712-9042-dd62e59b695b,Austin Cantu,38,Male,New Jamesville,2020-07-30,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,48.69,,5.1
+8c1d6618-d586-4cfd-be37-cded43d7524c,Jessica Snyder,21,Prefer not to say,Ryanborough,2022-07-07,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,30.56,2020-10-16,8.1
+c9feef8e-5c38-49c7-aa35-46d7e3bde09d,Mrs. Jennifer Hanson,18,Male,Lake Jennifer,2023-08-01,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,58.59,2021-09-11,3.4
+c8a1e23e-b158-41c9-96c3-cc0c422b45b6,Marie Sutton,60,Prefer not to say,New Melissaview,2023-12-22,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,17.03,2023-03-11,9.1
+17586baa-002b-46cd-80e6-26f1ecfb0e68,Sarah Arnold,37,Male,North Adamborough,2022-12-20,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,33.26,2022-04-11,7.7
+1a5c871f-c1ab-4c8b-b5aa-baf50fa761ce,Kevin Vega,28,Male,Hendersonberg,2023-06-02,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,88.51,2023-07-31,8.5
+8d222be2-ceb1-4e65-86b9-6094b2451338,Billy Wilson,57,Non-binary,Petertown,2021-06-06,f54773c7-b1d6-419e-a2b1-5cd16bbb2ad7,Engineer Mission-Critical Experiences,25.71,,5.3
+c4b60ca3-df10-4786-b07f-b5e29d415591,Mary Schroeder,35,Prefer not to say,South Daniel,2023-03-11,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,79.78,2020-09-23,8.5
+8708a607-47aa-4198-ab63-ee5c80cc0736,Robert Colon,45,Prefer not to say,Jeffreyhaven,2023-09-13,00096c59-ad88-47d7-9e85-b5d365ebe7f0,Drive Dynamic Eyeballs,55.94,2021-04-02,1.2
+163585c4-0a4b-4cb3-a992-9b708b0bf8b6,Tamara Gonzales,59,Prefer not to say,Leetown,2020-09-13,7987d489-37fc-415b-a959-f682779f3407,Harness Impactful Bandwidth,19.36,2022-07-12,9.5
+fe8a5293-e8c9-40df-91d4-7c013196d62f,Nicole Larson,20,Female,South Danielville,2021-10-18,6ae5fe20-0ee0-49fa-b803-a0c5e5bec06c,E-Enable B2B Web Services,84.66,2022-01-03,8.6
+69aa5750-9db3-4e99-ae02-131844d0f7b8,Alexander Payne,18,Prefer not to say,Richardshire,2022-03-21,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,27.34,,1.3
+ad3b6887-dc39-4201-bc86-32f726bcf3db,Angela Herman,30,Male,New Rebeccachester,2023-11-13,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,31.39,,3.9
+4e741c09-981c-468b-810a-98611f2ae367,Meghan Richardson,53,Male,Villaborough,2021-06-14,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,40.87,,3.5
+b0e7d82e-57ad-4dda-9fd0-9114fa2f2815,Lynn Becker,49,Prefer not to say,East Andrew,2023-06-25,61138c92-c2f8-4535-86eb-ebe358dd38f8,Transform Out-Of-The-Box Schemas,23.03,2023-01-20,8.9
+db9a5e62-825a-481c-9e8c-9ba90d935d4f,Mark Brandt,42,Prefer not to say,West Matthewland,2023-02-23,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,25.48,2024-03-05,1.0
+55dc145c-a90b-4af2-bd0e-07f8e87d70aa,Kayla Norton,59,Non-binary,Josephberg,2024-01-23,0233a0a9-3428-4dfc-b308-206a6a129e4a,Scale 24/7 Mindshare,85.2,2022-03-19,4.0
+9d42ee77-95b3-42f0-a343-ec8c447478d6,Jacob Turner,28,Male,South Leslieton,2024-03-22,e4b44d1a-5851-4d51-9327-471b6594928e,Empower Front-End Supply-Chains,20.71,,1.4
+22c7de77-aba2-4208-9a88-0f79d03197c8,Nicole Phillips,43,Male,South Vincentbury,2020-02-18,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,98.65,2021-12-15,8.4
+010b8a98-e039-4c4a-b3af-d7007c9873e3,Vincent Bowen,23,Prefer not to say,South Davidborough,2020-01-15,e92b2c62-915f-40d9-816c-ddce7db54064,Cultivate Killer Niches,49.87,2021-07-22,7.6
+36c36ef4-cef1-4875-80c8-56f161093e93,Vincent Wolfe,44,Prefer not to say,Gloverberg,2022-04-13,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,2.49,2021-04-17,5.0
+b25ce3f4-09e1-4348-b925-d9f94e0eb9f1,Heather Chambers,47,Male,East Ethan,2022-08-13,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,86.87,,5.4
+d9d4ce0b-a30c-44eb-8890-6cd5b5e0c4ce,Andrew Lloyd MD,34,Female,Lake Jeremytown,2024-03-28,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,3.6,2022-11-08,7.4
+da4997a5-3ef0-41b9-899e-6482970baf4c,Keith Gomez,39,Non-binary,Huangshire,2020-10-04,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,66.71,2023-07-27,7.8
+b20a4972-d409-49db-bce4-2c754107f8ba,Keith Willis,39,Prefer not to say,Timothyhaven,2020-03-25,d29f4b36-0904-46a0-a101-bb90c570c716,Streamline Customized Vortals,84.19,2023-05-17,7.7
+58bae02e-7843-476f-bfe9-81724ad17b16,Erin Cooper,43,Prefer not to say,Port Chris,2022-07-21,29e9163c-5043-4af2-a803-1927f7499bfd,Empower Sticky Mindshare,96.47,2022-10-26,9.6
+ff7d2015-4340-45c9-888c-adc1b555eb13,Patrick Ward,20,Female,Port Scottchester,2024-05-31,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,85.0,2022-07-16,1.3
+d015e03e-b8b3-4976-9567-e465c68da1ce,Dawn Gordon,42,Non-binary,Wheelerberg,2024-05-03,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,90.79,2021-01-07,1.2
+5dfde957-2d60-48c6-b782-0af484cff07e,Gabriel Blackburn,22,Male,East Matthewton,2021-12-20,80587f52-8abe-483e-8ccf-5623e09a3a86,Morph Back-End Schemas,42.5,2021-06-12,6.5
+d855427e-3be8-45d5-b388-6714ab7776f0,Douglas Rowe,41,Non-binary,Port Jasminhaven,2021-04-22,c7da02b4-a356-48d3-bb30-1f37bb542a8f,Maximize Innovative Platforms,90.79,2024-05-21,4.4
+628a740c-9300-4376-906e-99e1d1b82e78,Kendra Adams,46,Male,New Vincent,2024-05-27,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,23.65,2021-06-18,7.6
+20cb6850-7e39-4a3c-826e-1463da1c60d4,Andrea Gardner,49,Female,Lake Dennis,2021-11-07,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,49.01,,6.7
+9816855f-4f82-4cde-ae2a-a6d2196134e6,Michael Sullivan IV,23,Male,Loweton,2022-01-02,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,70.53,,4.3
+66d9c40a-2a04-485f-8b2e-fd2921301cc5,Duane Serrano,38,Male,Timothyburgh,2024-04-27,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,2.1,2022-08-31,2.5
+a373520c-7279-451a-83e9-c16c0000dbff,Lindsay Hill,19,Non-binary,West Jeffrey,2020-01-06,f1c0b3e0-a164-4923-8642-9fab19b80fcd,Cultivate Real-Time Partnerships,76.31,,8.3
+41695772-b2e2-4773-a5cc-78585b6e45c3,Kimberly Gonzales,42,Non-binary,South Tiffanyside,2022-09-25,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,27.68,,7.7
+2e38da61-63cc-4b6c-954a-1ed7ee6918ed,Kevin Howard,52,Female,Emilytown,2020-06-27,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,91.08,2020-07-23,6.2
+5eb3a522-a2cd-4eaa-a2c2-a232179ca0aa,Laura Washington,58,Non-binary,Longmouth,2023-06-05,00096c59-ad88-47d7-9e85-b5d365ebe7f0,Drive Dynamic Eyeballs,19.95,2023-03-06,5.9
+cd5a49a6-ceb5-4568-af85-6df3f2e470a9,Michelle Grant MD,23,Female,Wisebury,2022-10-09,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,96.26,2021-06-27,1.7
+98d68067-e3e7-49da-8687-cd6ca4b336a8,Crystal Harris,58,Male,Vasquezburgh,2023-03-07,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,82.2,2020-12-07,7.1
+f2294369-90f2-4e2b-95c4-0bfbc77d39e2,Richard Barnett,32,Male,New Gabriel,2024-04-09,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,12.28,,3.5
+ab386a67-4c56-44a4-9d58-95aada888e00,Travis Simmons,38,Female,Port Claudia,2023-01-19,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,47.12,2023-10-24,8.9
+299fc786-f0ff-4e20-b443-74d9bbb85e99,Daniel Ortiz,54,Male,Sallyfort,2022-10-27,00096c59-ad88-47d7-9e85-b5d365ebe7f0,Drive Dynamic Eyeballs,3.35,2024-04-09,10.0
+ca185bb6-f525-4da3-93d5-86a9790393ae,Valerie Thompson,28,Prefer not to say,New Jenniferville,2021-04-19,dd3fcb3d-ae5e-41ef-b4cd-459b9ec058fb,Strategize Integrated Convergence,67.32,2020-11-14,5.4
+226da1cc-5a00-4ca6-8062-274ec7712b5a,Justin Ward,30,Non-binary,New Sonya,2022-01-05,8a488d5f-ab40-45d6-9667-7e68cfdf5943,Visualize Integrated Portals,73.84,2023-03-01,3.3
+973d1289-66c5-4071-a79b-900af41a7036,Christopher Taylor,53,Prefer not to say,Bryanside,2022-09-17,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,65.32,2021-07-06,4.9
+d14f18cd-3eea-402d-8c82-e9bc20db9ec0,Chelsea Adams,49,Non-binary,Katrinaville,2022-01-13,6c74e326-a37e-4715-8837-7bd1257ff33a,Morph User-Centric Schemas,36.25,2023-01-14,8.4
+f729180b-2064-49f4-8a01-0e2c3b2c8ad2,Derrick Cowan,39,Female,Whiteland,2023-06-28,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,4.63,,6.4
+473e7d1c-f5a3-4bdf-ae45-0f1b08871854,Jerome Hoffman,34,Male,Cooleyberg,2022-08-04,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,39.09,2020-06-02,8.3
+46a9270f-1275-458a-8482-99fc2bc74c7d,Kevin Miller,47,Prefer not to say,Ronaldside,2023-05-29,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,49.38,,2.2
+a4659e7c-8bc0-4459-b25a-c98876633f37,Robert Morgan,54,Female,South Colleen,2021-11-21,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,86.68,,3.0
+20d332a9-015f-4dbf-9385-feac5b2d6115,Stephanie Taylor,40,Female,Eatonfurt,2023-02-21,e92b2c62-915f-40d9-816c-ddce7db54064,Cultivate Killer Niches,76.67,2020-08-20,4.2
+7c5c05e7-861a-4c50-955c-abce57359b8e,Michael Walker,52,Non-binary,Port Joshua,2020-11-30,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,51.13,2022-11-10,1.8
+5d92e39a-ff7b-4585-b14c-bf2505f37135,Cynthia Johnson,49,Female,West Michael,2022-10-28,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,34.03,2020-08-02,7.7
+e5a296d0-a290-44c1-8ee5-237ddd7989b9,Alexis Hill,51,Male,Elaineshire,2022-08-21,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,16.53,2023-12-26,7.8
+a24e629d-5464-4e58-b41c-6cd1378cf70e,Diane Hicks,47,Non-binary,Bryanport,2021-11-21,659e3086-ea5c-48c7-8672-76101344972d,Orchestrate Robust Systems,30.82,,7.6
+cf1df61a-1ab1-40ad-9faf-676047c04812,Seth Lambert,23,Male,Port Jenniferborough,2023-11-09,58cd63be-ae8b-429f-8903-44fd9a31aaa3,Leverage Best-Of-Breed E-Services,60.61,2020-07-30,2.2
+b846727c-af3e-451c-aab6-4ae486fb8b3f,Dennis Terry,58,Non-binary,Shawntown,2022-08-22,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,53.06,2020-05-02,5.2
+949e0ad7-8c5c-4826-b6b6-9396d8a9fb97,Matthew Sanders,46,Female,North Cody,2020-03-30,c7da02b4-a356-48d3-bb30-1f37bb542a8f,Maximize Innovative Platforms,21.1,2022-11-02,1.3
+a29f66bc-ca32-4553-90a6-a5ea3e68791d,Bethany Carpenter,44,Non-binary,Paulmouth,2021-01-19,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,84.34,,9.2
+74906906-46c4-4608-9dc0-dfc3f26239e5,Brandi Wong,21,Non-binary,East Matthewstad,2023-11-17,11fdb587-81fe-4f65-8c7f-a645a2afb701,Reinvent Dot-Com E-Commerce,45.8,2023-11-16,9.6
+df4bab4e-9ff3-4122-af67-44b50f1920ac,Teresa Mills,55,Male,Johnfort,2024-03-29,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,21.71,2022-07-10,9.9
+f8082f55-e9ed-4cbc-9965-89b07d18cfa0,Kristen Gomez,34,Female,Melissafort,2024-06-06,00096c59-ad88-47d7-9e85-b5d365ebe7f0,Drive Dynamic Eyeballs,99.13,2023-05-27,8.4
+94a9a8ce-cc04-4ca0-a2d1-5dfaa5461196,Kristin Bowman,26,Prefer not to say,Millerchester,2021-08-08,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,40.08,,4.8
+22416c00-0fa5-4834-b0a8-6a8ed5b2afcb,Angela Harper,41,Female,Port Davidtown,2021-07-23,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,33.57,,3.9
+04643c52-4f41-4573-b8ad-8f03522b6789,Robert Simpson,44,Prefer not to say,Port Lorichester,2023-08-15,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,8.34,2023-09-29,4.8
+678ec370-e2a2-4c6b-9924-44ce428c61c5,Matthew Jones,23,Female,North Ericstad,2022-04-12,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,44.23,2022-07-11,3.6
+1e340af6-1d53-419d-8337-b44259b75352,Heather Harris,42,Prefer not to say,Lake Michelle,2024-03-07,0233a0a9-3428-4dfc-b308-206a6a129e4a,Scale 24/7 Mindshare,78.53,2021-10-02,1.5
+e2830262-70f1-4ba4-a83b-41912f347fae,Eric Nash,25,Non-binary,East Linda,2023-02-14,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,5.55,,4.5
+dfc03db4-70c8-4803-aad0-3f753a98db68,Debra Clements,58,Male,South Travis,2021-11-16,0b32aa18-87d2-4767-bfc0-4014582bed7f,Engage Dynamic Models,84.93,2023-01-12,9.3
+18e2b06f-7ce9-4af8-b11e-e2d7b9e96f69,Mikayla Grant,38,Prefer not to say,West Frederick,2021-12-01,659e3086-ea5c-48c7-8672-76101344972d,Orchestrate Robust Systems,96.03,2020-09-13,6.2
+07f8074a-323f-433b-ad50-674585b0c44c,Anthony Morrison,59,Non-binary,Williamport,2023-02-20,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,15.61,2022-03-20,9.0
+2872f6d9-71b9-4ac6-b159-62255d3f3a79,Matthew Carroll,39,Non-binary,Chenstad,2024-04-20,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,10.9,2023-05-25,7.8
+b591dbd5-89ac-4c3e-a5da-cf0723ee73bd,Desiree Fischer,37,Prefer not to say,South Bryan,2021-11-07,e6a92d41-1a16-408b-b43f-6560769cc438,Monetize Virtual Convergence,11.94,2021-08-08,6.9
+309eb508-ac25-445b-b10c-14e6499ec33f,Ricky Rodriguez,31,Prefer not to say,New Richardburgh,2021-03-13,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,72.95,2023-12-07,5.6
+55a42b7a-e41b-47b1-97d4-c1fde4fb1b38,Stephen Sanders,35,Female,East Alec,2020-10-16,07394091-05a8-48fc-90d4-88d98536c10d,Transform End-To-End Niches,96.96,,8.1
+ace30ecf-06c4-48f0-83c8-0e93bff0403f,Zachary Carter,56,Prefer not to say,Port Jamie,2023-05-07,dcee6178-42bc-4c92-94bc-62644add531d,Empower Ubiquitous Mindshare,42.66,2024-03-02,2.5
+fef08411-0462-4cd6-84b3-08b1343e72a0,Daniel Crawford,53,Female,Jillchester,2024-04-18,61138c92-c2f8-4535-86eb-ebe358dd38f8,Transform Out-Of-The-Box Schemas,44.89,2021-09-12,3.7
+8c96f41a-ff02-4bc0-a53c-3dc2317f1c71,Jessica Soto,53,Prefer not to say,South Meganborough,2024-03-30,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,94.48,2023-04-09,1.4
+a04d201c-2b2f-40bc-abee-5bd61a47de22,Samuel Lewis,31,Non-binary,Higginston,2024-01-09,260e2762-6272-4771-9455-2d5a47dfbc31,Grow 24/7 Content,58.64,2020-09-08,4.0
+1c099a0a-e122-479e-8dc3-ec93daf8afd3,Nicole Moore,56,Female,Lake Dustinburgh,2021-07-13,70ba1762-aebb-42e4-b622-ad47744198fc,Harness Innovative Communities,87.01,2021-11-14,3.7
+f2ec6762-b862-494d-aec8-4e635e9b1303,Larry Ferguson,49,Male,New Jayberg,2022-06-01,5917be82-998a-4d76-bac6-51960486fa0b,Benchmark Clicks-And-Mortar Supply-Chains,24.6,2022-05-12,5.8
+d23742f1-cf0a-43d3-9194-d07c3435c2c0,Kathleen Ruiz,43,Male,West Miguelfurt,2022-12-31,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,80.81,2023-03-23,7.3
+8e1ef408-8123-4312-9e84-acabbdc98a4b,Kathy Lucas,20,Male,Cabreratown,2022-07-06,2f87cc30-5a48-4367-a1d8-56c8d6d011d2,E-Enable Granular E-Commerce,3.27,2022-01-23,5.0
+01c9be9b-6f08-4a31-86bd-f808edb6b2c7,Steven Johnson,20,Female,West Heather,2020-09-22,6c74e326-a37e-4715-8837-7bd1257ff33a,Morph User-Centric Schemas,85.42,,5.1
+6fa77bbc-2469-4da8-930d-95096482bf54,Angela Wilson,28,Female,Richardstad,2020-08-20,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,90.13,2020-05-17,9.2
+385d1aba-7e63-4e6b-bc3c-a6b479dddcd0,Shawn Jones,47,Non-binary,Lisabury,2021-01-16,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,95.4,2024-01-22,3.7
+18deeb36-c87e-46a1-bef4-b1ac574030a3,Christopher Thomas,41,Prefer not to say,Rayville,2024-01-22,67e2ec3a-a915-4060-b912-21cb0a3739dd,Unleash Extensible Systems,42.71,2022-05-16,6.0
+f8c1906c-bbf6-4573-abc1-806fdac21f40,Michael Martin,45,Male,West Daniel,2022-08-02,51dca632-75d1-47ec-8a27-dfb9030390ee,Envisioneer Innovative Metrics,37.63,2022-06-01,9.4
+2890bfc4-4c29-4e8a-a063-95623e8bb7e9,Sara Fisher,18,Male,Francismouth,2021-04-28,56aeace5-a1c2-49d8-840a-b3b7ce3e5633,Leverage Collaborative Interfaces,4.9,2020-03-14,3.0
+8b6cb5d8-50f7-4a11-a699-81e8fb315241,Laura Zimmerman,30,Prefer not to say,Kaitlynburgh,2022-07-12,c7da02b4-a356-48d3-bb30-1f37bb542a8f,Maximize Innovative Platforms,65.56,2020-08-02,5.1
+f74ce8a6-f58e-4c7e-9955-3f8e43031e3b,Ivan Walker,51,Male,Port Richardburgh,2022-04-20,be3e7d9c-de42-40b4-b5b9-3e824896949a,Synergize Compelling E-Business,91.9,2021-08-27,7.2
+6b5f5dcb-8df3-4a47-b089-0db92a61f3f0,Rodney Mitchell,18,Male,Danieltown,2021-09-23,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,64.3,2020-10-10,4.2
+23375b12-d159-4a0a-af3e-4fad009c076d,Keith Adams Jr.,53,Female,Lake Clintonberg,2022-08-02,da2b8496-0d1c-4369-9592-e29cf1973167,Empower B2B Bandwidth,68.59,2020-02-02,7.8
+64c6ea41-44b0-46d9-9f59-421f93e6cc12,Steven Cobb,49,Non-binary,North Aaronview,2021-10-08,1c39c713-d96c-4513-a58c-c4caa534cc47,Matrix Collaborative Niches,77.62,,7.7
+d44dfa87-2101-4461-a4a2-aadc7ff6508b,Jason Garcia,19,Female,Baileyport,2023-05-28,d27df333-38e7-4dfa-b2aa-04ee72d433f5,Synergize Seamless Paradigms,79.17,2020-09-27,7.0
+b090a506-79c6-416d-ae48-a3877bbdc0f5,Michael Turner,59,Female,Scottside,2020-12-26,11c63930-b1c1-45b5-9790-b970b3207d60,Harness Killer Relationships,6.88,2021-09-05,1.9
+b226433b-071e-4696-bd64-53ed8a921b2d,Jessica White,41,Non-binary,South Josephborough,2023-06-13,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,38.89,,4.2
+98eb0f6c-fb03-46a8-b366-003051357736,Jennifer Andrews,60,Male,Alvarezborough,2024-01-31,658f9d9a-e9d8-493e-923c-e18612fe8ce9,Whiteboard Customized Experiences,99.76,2024-03-24,4.0
+20afcee2-5853-4d19-91ed-23fedd6e529f,Jeffery Rivers,34,Female,Karenshire,2020-08-13,ad88cf95-653d-47c1-9bd2-055f5e18b139,Facilitate Synergistic Interfaces,9.1,2022-05-05,9.3
+1a6bb96c-8593-4059-a8bb-a6cae6029030,Steven Rodriguez,53,Non-binary,West Jeffrey,2024-02-02,fb4eddd7-68ad-44af-b86c-ead63c3fa3ac,Syndicate 24/365 Channels,64.79,2020-02-11,4.5
+22c8442a-5d07-49f3-862a-8b61571c1028,Emily Farley,33,Female,Griffinton,2020-02-23,0e319c4c-3dee-482e-9a02-048e7ffdb7a9,Benchmark Granular Web Services,97.42,2020-11-28,9.7
+a089dc0e-7a15-4820-b52d-bba774147e90,Sean White,33,Non-binary,Lake Richardborough,2023-05-25,7987d489-37fc-415b-a959-f682779f3407,Harness Impactful Bandwidth,45.21,2023-01-16,5.2
+7c5690ef-4327-4fc7-a188-37daabe0cb87,Logan Lopez,19,Male,Amandamouth,2022-12-21,29e9163c-5043-4af2-a803-1927f7499bfd,Empower Sticky Mindshare,3.46,,8.9
+31e3af62-86ec-490d-afd6-c6c459b45a53,Jordan Johnson,51,Non-binary,Longchester,2020-12-23,f1abcc96-ca20-48a0-8a22-128715f3ffd1,Transform Wireless Communities,3.59,2023-07-24,9.9
+46cd1727-3dc0-4df3-85d9-d24b0dbbf18d,Keith Gonzales,24,Female,Port Michelehaven,2021-05-16,ae273a47-e81b-442c-9d2d-2dd960a951f0,Visualize Back-End Technologies,26.29,2023-12-27,1.3
+9548a310-a6df-4957-965c-33b132865122,Michael Woods,48,Male,New Michaeltown,2024-05-31,99bbc8c6-e1e0-443c-b1f8-28a98c91f0d8,Deploy Wireless E-Business,35.21,2021-01-10,4.1
+d03d4e91-c130-480a-984c-fd7f7281da9e,Susan Oneal,53,Female,Smithville,2024-01-06,659e3086-ea5c-48c7-8672-76101344972d,Orchestrate Robust Systems,48.11,,2.9
+10bc9e45-75cd-481d-bf97-6659d1d41056,Paul Huber,26,Prefer not to say,Pacehaven,2024-04-23,00096c59-ad88-47d7-9e85-b5d365ebe7f0,Drive Dynamic Eyeballs,90.43,,4.9
+247dbd28-3a74-4b55-b6c2-b80fcc27761b,Michael Cohen,58,Non-binary,Port Anthonyland,2021-06-14,ae20d889-0036-492c-9d9c-7a789fe82a8e,Leverage Ubiquitous Bandwidth,54.41,2022-09-19,8.8
+1c5759fc-7582-4d1d-9325-612e06bedeec,Marie Rangel,22,Non-binary,East Hannah,2020-09-05,5a97a917-18f3-42a2-8dfa-5e56e1f59973,Innovate Robust Roi,30.1,,3.4
+f2b7c4ed-640c-4fab-9c2b-b077a53c1711,Lauren Gutierrez,39,Non-binary,Smithbury,2022-03-07,160e564e-9d4c-410a-a7c4-efcbc993d4d6,Revolutionize Dynamic Roi,2.52,2021-06-06,9.7
