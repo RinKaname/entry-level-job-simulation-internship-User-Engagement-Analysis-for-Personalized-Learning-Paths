@@ -1,0 +1,101 @@
+--- User Engagement and Demographics Analysis ---
+NOTE: 'occupation' data is not available in the provided files.
+
+Average Engagement Score by Age Group:
+age_group
+25-34    110.502833
+45-54    110.096909
+35-44    108.166000
+55-64    104.657692
+18-24     96.270575
+Name: engagement_score, dtype: float64
+
+
+Average Engagement Score by Gender:
+gender
+Non-binary           110.461860
+Prefer not to say    107.488627
+Female               106.363206
+Male                 102.320797
+Name: engagement_score, dtype: float64
+
+==================================================
+
+--- Course Popularity and Effectiveness Analysis ---
+NOTE: 'level' and 'language' data for courses are not available in the provided files.
+
+Most Popular Courses by Enrollment:
+course_name_student
+Envisioneer Innovative Metrics       19
+E-Enable Granular E-Commerce         16
+Strategize Integrated Convergence    14
+Empower B2B Bandwidth                14
+Transform Wireless Communities       14
+Grow 24/7 Content                    14
+Streamline Customized Vortals        13
+Empower Front-End Supply-Chains      13
+Engage Dynamic Models                13
+Harness Innovative Communities       13
+Name: count, dtype: int64
+
+
+Course Completion Rates (%):
+course_name_student
+Scale 24/7 Mindshare                         100.000000
+Maximize Innovative Platforms                100.000000
+Facilitate Synergistic Interfaces             90.000000
+Reinvent Revolutionary Partnerships           88.888889
+Harness Impactful Bandwidth                   88.888889
+Drive Dynamic Eyeballs                        88.888889
+Empower B2B Bandwidth                         85.714286
+Morph Back-End Schemas                        85.714286
+Visualize Integrated Portals                  85.714286
+Benchmark Clicks-And-Mortar Supply-Chains     83.333333
+Name: completed, dtype: float64
+
+
+Course Success by Category:
+                   enrollment_count  average_completion_rate  average_rating
+category
+UI/UX Design                    117                72.649573        3.872650
+Digital Marketing               115                74.782609        4.093913
+Web Development                 106                70.754717        3.914151
+Cybersecurity                   102                75.490196        3.857843
+Data Science                     60                60.000000        3.753333
+
+==================================================
+
+--- Personalized Learning Path Suggestions ---
+To create personalized learning paths, we can analyze course popularity within demographic groups.
+
+Popular course categories by Age Group:
+age_group
+18-24      Web Development
+25-34    Digital Marketing
+35-44    Digital Marketing
+45-54    Digital Marketing
+55-64         UI/UX Design
+dtype: object
+
+Popular course categories by Gender:
+gender
+Female               Digital Marketing
+Male                   Web Development
+Non-binary               Cybersecurity
+Prefer not to say        Cybersecurity
+dtype: object
+
+Recommendation Strategy: Based on this, we can recommend courses from popular categories to new users from similar demographic groups to enhance engagement.
+
+==================================================
+
+--- User Satisfaction and Engagement Analysis ---
+Correlation between Course Rating, Engagement Score, and Completion:
+                  course_rating  engagement_score  completed
+course_rating          1.000000          0.042063   0.025629
+engagement_score       0.042063          1.000000   0.049615
+completed              0.025629          0.049615   1.000000
+
+Analysis: There is a weak positive correlation between course_rating and engagement_score/completion. Higher-rated courses are slightly associated with higher engagement and completion rates, but the effect is not strong.
+
+==================================================
